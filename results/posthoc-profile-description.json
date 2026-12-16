@@ -1,0 +1,20 @@
+{
+  "posthoc": true,
+  "no_new_runs": true,
+  "primary_unchanged": true,
+  "primary_direction_counts_by_authored_noise_profile": {
+    "common_x": {
+      "lower": 9,
+      "higher": 15
+    },
+    "cyclic": {
+      "lower": 12,
+      "higher": 12
+    },
+    "hashed": {
+      "higher": 18,
+      "lower": 6
+    }
+  },
+  "scope": "Descriptive subgroup counts from prespecifiedprofiles, examined afterprimary. No tuning or population/hardwareclaim."
+}

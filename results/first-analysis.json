@@ -1,0 +1,4770 @@
+{
+  "primary": {
+    "left": "paper_budget",
+    "right": "paper_fixed",
+    "metric": "observed_error",
+    "cases": 72,
+    "directions": {
+      "lower": 27,
+      "tie": 0,
+      "higher": 45
+    },
+    "median_left_error": 0.00018958026545863704,
+    "median_right_error": 0.00019191254413267363,
+    "mean_left_length": 10,
+    "mean_right_length": 766,
+    "records": [
+      {
+        "id": "d00-r32-e0.0001-common_x",
+        "left_error": 2.5756402412428472e-05,
+        "right_error": 0.00020000000000001717,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d00-r32-e0.0001-cyclic",
+        "left_error": 3.0498345608563163e-05,
+        "right_error": 0.00020000000400000365,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d00-r32-e0.0001-hashed",
+        "left_error": 0.00035335301020904096,
+        "right_error": 0.0001260815621981793,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d00-r128-e0.0001-common_x",
+        "left_error": 0.00018589022484922355,
+        "right_error": 0.00019999999999996447,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d00-r128-e0.0001-cyclic",
+        "left_error": 0.00018470292337076475,
+        "right_error": 0.00020000000399999726,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d00-r128-e0.0001-hashed",
+        "left_error": 6.170191100062208e-05,
+        "right_error": 7.681181393821336e-05,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r32-e0.0001-common_x",
+        "left_error": 2.225859694500713e-16,
+        "right_error": 0.00019999999999999822,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r32-e0.0001-cyclic",
+        "left_error": 0.00019956306452346203,
+        "right_error": 0.00020000000400001252,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r32-e0.0001-hashed",
+        "left_error": 0.00013486709795439215,
+        "right_error": 0.00012404749437889995,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r128-e0.0001-common_x",
+        "left_error": 4.440976833850494e-16,
+        "right_error": 0.00019999999999999527,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r128-e0.0001-cyclic",
+        "left_error": 0.00019997217327644718,
+        "right_error": 0.00020000000399999777,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r128-e0.0001-hashed",
+        "left_error": 0.0001493001824134176,
+        "right_error": 9.70192745020726e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r32-e0.0001-common_x",
+        "left_error": 0.0007578403766757886,
+        "right_error": 2.7866635671406306e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r32-e0.0001-cyclic",
+        "left_error": 0.0007614303054354682,
+        "right_error": 0.00020000000400000707,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r32-e0.0001-hashed",
+        "left_error": 0.0005924616685755731,
+        "right_error": 4.770282806292061e-09,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r128-e0.0001-common_x",
+        "left_error": 0.0002348650235422351,
+        "right_error": 3.3195695273412814e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r128-e0.0001-cyclic",
+        "left_error": 0.00023571579771075146,
+        "right_error": 0.00020000000400000878,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r128-e0.0001-hashed",
+        "left_error": 0.00015853690604448285,
+        "right_error": 0.00011064578286983669,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r32-e0.0001-common_x",
+        "left_error": 0.0005907771404113497,
+        "right_error": 0.000200000000000024,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r32-e0.0001-cyclic",
+        "left_error": 0.0005985859117745169,
+        "right_error": 0.00020000000399997235,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r32-e0.0001-hashed",
+        "left_error": 0.0007505458561528415,
+        "right_error": 3.98108765712522e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r128-e0.0001-common_x",
+        "left_error": 0.00015057642872429234,
+        "right_error": 0.0002000000000000042,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r128-e0.0001-cyclic",
+        "left_error": 0.0001486599864843045,
+        "right_error": 0.00020000000399999392,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r128-e0.0001-hashed",
+        "left_error": 5.8174647450784184e-06,
+        "right_error": 4.366052801455973e-05,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r32-e0.0001-common_x",
+        "left_error": 0.0006588928131110343,
+        "right_error": 2.986500947091879e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r32-e0.0001-cyclic",
+        "left_error": 0.0006632520884585476,
+        "right_error": 0.00020000000399996546,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r32-e0.0001-hashed",
+        "left_error": 0.0006717106144743314,
+        "right_error": 8.921338663854831e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r128-e0.0001-common_x",
+        "left_error": 0.00014631919918056,
+        "right_error": 4.52971031032985e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r128-e0.0001-cyclic",
+        "left_error": 0.0001452398582596282,
+        "right_error": 0.00020000000400000945,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r128-e0.0001-hashed",
+        "left_error": 0.00024053584851533265,
+        "right_error": 8.890399418257979e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r32-e0.0001-common_x",
+        "left_error": 0.00035888339675962266,
+        "right_error": 0.00019999999999997236,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r32-e0.0001-cyclic",
+        "left_error": 0.00015881104001363894,
+        "right_error": 0.00020000000399999482,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r32-e0.0001-hashed",
+        "left_error": 0.0004983260152284767,
+        "right_error": 4.2402786726964626e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r128-e0.0001-common_x",
+        "left_error": 2.1963474857915474e-05,
+        "right_error": 0.00019999999999998852,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r128-e0.0001-cyclic",
+        "left_error": 0.00017804105924195584,
+        "right_error": 0.00020000000399999335,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r128-e0.0001-hashed",
+        "left_error": 0.0001430175187834378,
+        "right_error": 0.00014483234789728776,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r32-e0.0001-common_x",
+        "left_error": 9.23248970888113e-05,
+        "right_error": 0.0002000000000000413,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r32-e0.0001-cyclic",
+        "left_error": 9.812861507211803e-05,
+        "right_error": 0.00020000000399993781,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r32-e0.0001-hashed",
+        "left_error": 3.4079617247334174e-05,
+        "right_error": 0.00013970320560997458,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r128-e0.0001-common_x",
+        "left_error": 0.00019327030606805054,
+        "right_error": 0.00019999999999999348,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r128-e0.0001-cyclic",
+        "left_error": 0.00019473402809920965,
+        "right_error": 0.00020000000399999726,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r128-e0.0001-hashed",
+        "left_error": 8.346484191030429e-05,
+        "right_error": 7.68215239043826e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r32-e0.0001-common_x",
+        "left_error": 0.0005032619175861757,
+        "right_error": 2.4869056269008837e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r32-e0.0001-cyclic",
+        "left_error": 0.0006987284968285039,
+        "right_error": 0.00020000000399995513,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r32-e0.0001-hashed",
+        "left_error": 0.00031585553346750994,
+        "right_error": 0.0001838250882653828,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r128-e0.0001-common_x",
+        "left_error": 3.1453869849137406e-05,
+        "right_error": 4.152234132552227e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r128-e0.0001-cyclic",
+        "left_error": 0.00023032943759777947,
+        "right_error": 0.00020000000400000937,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r128-e0.0001-hashed",
+        "left_error": 0.00010495896220227728,
+        "right_error": 0.00013675507716785133,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r32-e0.0001-common_x",
+        "left_error": 0.0008614706903775155,
+        "right_error": 2.6201282364254896e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r32-e0.0001-cyclic",
+        "left_error": 0.0006614184707288837,
+        "right_error": 0.00020000000399998495,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r32-e0.0001-hashed",
+        "left_error": 0.0007171139872969769,
+        "right_error": 0.0001536442577407841,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r128-e0.0001-common_x",
+        "left_error": 5.260650260010226e-05,
+        "right_error": 3.619327400557278e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r128-e0.0001-cyclic",
+        "left_error": 0.0001473967820738942,
+        "right_error": 0.00020000000400000715,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r128-e0.0001-hashed",
+        "left_error": 0.00011548753118895444,
+        "right_error": 6.185765456519522e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r32-e0.0001-common_x",
+        "left_error": 0.00018161275119822688,
+        "right_error": 2.919890155510285e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r32-e0.0001-cyclic",
+        "left_error": 0.0003815878708976816,
+        "right_error": 0.0002000000039999608,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r32-e0.0001-hashed",
+        "left_error": 0.00016886853155897262,
+        "right_error": 1.7460622765487273e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r128-e0.0001-common_x",
+        "left_error": 9.890933188194137e-06,
+        "right_error": 3.841371879424645e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r128-e0.0001-cyclic",
+        "left_error": 0.00020988959341357115,
+        "right_error": 0.00020000000399998452,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r128-e0.0001-hashed",
+        "left_error": 0.00012758531856103765,
+        "right_error": 0.00011547006051118904,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r32-e0.0001-common_x",
+        "left_error": 0.0002561408540371414,
+        "right_error": 0.00020000000000001017,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r32-e0.0001-cyclic",
+        "left_error": 0.0004561545029823791,
+        "right_error": 0.00020000000399994792,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r32-e0.0001-hashed",
+        "left_error": 0.00027397652366631186,
+        "right_error": 0.00010464091299024563,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r128-e0.0001-common_x",
+        "left_error": 1.5781398463953968e-05,
+        "right_error": 0.00020000000000000763,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r128-e0.0001-cyclic",
+        "left_error": 0.0002157823955884944,
+        "right_error": 0.0002000000039999705,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r128-e0.0001-hashed",
+        "left_error": 3.8955211055551707e-05,
+        "right_error": 0.00011890271590299591,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r32-e0.0001-common_x",
+        "left_error": 0.001161359230918141,
+        "right_error": 2.5535253325187966e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r32-e0.0001-cyclic",
+        "left_error": 0.0009690891752071912,
+        "right_error": 0.00020000000399996554,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r32-e0.0001-hashed",
+        "left_error": 0.0011427095573395478,
+        "right_error": 1.6560849055788863e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r128-e0.0001-common_x",
+        "left_error": 7.258495193238317e-05,
+        "right_error": 4.3409720262843753e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r128-e0.0001-cyclic",
+        "left_error": 0.00012555093740357557,
+        "right_error": 0.00020000000399998265,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r128-e0.0001-hashed",
+        "left_error": 0.00019745955886044285,
+        "right_error": 0.00012272869962917735,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      }
+    ]
+  },
+  "stronger_older_control": {
+    "left": "paper_budget",
+    "right": "older_budget",
+    "metric": "observed_error",
+    "cases": 72,
+    "directions": {
+      "lower": 67,
+      "tie": 0,
+      "higher": 5
+    },
+    "median_left_error": 0.00018958026545863704,
+    "median_right_error": 0.0003252796399935663,
+    "mean_left_length": 10,
+    "mean_right_length": 10,
+    "records": [
+      {
+        "id": "d00-r32-e0.0001-common_x",
+        "left_error": 2.5756402412428472e-05,
+        "right_error": 0.0004257223248158349,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d00-r32-e0.0001-cyclic",
+        "left_error": 3.0498345608563163e-05,
+        "right_error": 0.0005127735557220838,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d00-r32-e0.0001-hashed",
+        "left_error": 0.00035335301020904096,
+        "right_error": 0.00015933609256978096,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d00-r128-e0.0001-common_x",
+        "left_error": 0.00018589022484922355,
+        "right_error": 0.0002141081203935493,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d00-r128-e0.0001-cyclic",
+        "left_error": 0.00018470292337076475,
+        "right_error": 0.0003551295617303488,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d00-r128-e0.0001-hashed",
+        "left_error": 6.170191100062208e-05,
+        "right_error": 0.000244330441188399,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r32-e0.0001-common_x",
+        "left_error": 2.225859694500713e-16,
+        "right_error": 0.0001999023198964934,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r32-e0.0001-cyclic",
+        "left_error": 0.00019956306452346203,
+        "right_error": 0.00034179369618048865,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r32-e0.0001-hashed",
+        "left_error": 0.00013486709795439215,
+        "right_error": 0.00019765480664493874,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r128-e0.0001-common_x",
+        "left_error": 4.440976833850494e-16,
+        "right_error": 0.00019999389639123992,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r128-e0.0001-cyclic",
+        "left_error": 0.00019997217327644718,
+        "right_error": 0.0003478494783852274,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r128-e0.0001-hashed",
+        "left_error": 0.0001493001824134176,
+        "right_error": 0.0001817992449859609,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r32-e0.0001-common_x",
+        "left_error": 0.0007578403766757886,
+        "right_error": 0.0007578914431679237,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r32-e0.0001-cyclic",
+        "left_error": 0.0007614303054354682,
+        "right_error": 0.0008150320324644317,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r32-e0.0001-hashed",
+        "left_error": 0.0005924616685755731,
+        "right_error": 0.0005954251676381575,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r128-e0.0001-common_x",
+        "left_error": 0.0002348650235422351,
+        "right_error": 0.00016512628085411755,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r128-e0.0001-cyclic",
+        "left_error": 0.00023571579771075146,
+        "right_error": 0.0003260880480344878,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r128-e0.0001-hashed",
+        "left_error": 0.00015853690604448285,
+        "right_error": 0.00021040457930081527,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r32-e0.0001-common_x",
+        "left_error": 0.0005907771404113497,
+        "right_error": 0.000990649451855341,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r32-e0.0001-cyclic",
+        "left_error": 0.0005985859117745169,
+        "right_error": 0.0010323245787737991,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r32-e0.0001-hashed",
+        "left_error": 0.0007505458561528415,
+        "right_error": 0.0008311501230662641,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r128-e0.0001-common_x",
+        "left_error": 0.00015057642872429234,
+        "right_error": 0.00015057714914668745,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r128-e0.0001-cyclic",
+        "left_error": 0.0001486599864843045,
+        "right_error": 0.00031996901184154253,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r128-e0.0001-hashed",
+        "left_error": 5.8174647450784184e-06,
+        "right_error": 0.00010009917022164164,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r32-e0.0001-common_x",
+        "left_error": 0.0006588928131110343,
+        "right_error": 0.0010586402399602774,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r32-e0.0001-cyclic",
+        "left_error": 0.0006632520884585476,
+        "right_error": 0.0010934660657668453,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r32-e0.0001-hashed",
+        "left_error": 0.0006717106144743314,
+        "right_error": 0.0010514314095908174,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r128-e0.0001-common_x",
+        "left_error": 0.00014631919918056,
+        "right_error": 0.0002536669418718393,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r128-e0.0001-cyclic",
+        "left_error": 0.0001452398582596282,
+        "right_error": 0.0003793458111002361,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r128-e0.0001-hashed",
+        "left_error": 0.00024053584851533265,
+        "right_error": 0.00018908522422959626,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r32-e0.0001-common_x",
+        "left_error": 0.00035888339675962266,
+        "right_error": 0.00041196561996478755,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r32-e0.0001-cyclic",
+        "left_error": 0.00015881104001363894,
+        "right_error": 0.0003253680900612455,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r32-e0.0001-hashed",
+        "left_error": 0.0004983260152284767,
+        "right_error": 0.0005007834949140242,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r128-e0.0001-common_x",
+        "left_error": 2.1963474857915474e-05,
+        "right_error": 0.00020123317575596297,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r128-e0.0001-cyclic",
+        "left_error": 0.00017804105924195584,
+        "right_error": 0.0003603812927273725,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r128-e0.0001-hashed",
+        "left_error": 0.0001430175187834378,
+        "right_error": 0.0002120863866401762,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r32-e0.0001-common_x",
+        "left_error": 9.23248970888113e-05,
+        "right_error": 0.00030764420827564015,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r32-e0.0001-cyclic",
+        "left_error": 9.812861507211803e-05,
+        "right_error": 0.0004146793285027976,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r32-e0.0001-hashed",
+        "left_error": 3.4079617247334174e-05,
+        "right_error": 0.0002640565945544135,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r128-e0.0001-common_x",
+        "left_error": 0.00019327030606805054,
+        "right_error": 0.00020672819731400657,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r128-e0.0001-cyclic",
+        "left_error": 0.00019473402809920965,
+        "right_error": 0.00034956236214132207,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r128-e0.0001-hashed",
+        "left_error": 8.346484191030429e-05,
+        "right_error": 0.0001038761803747526,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r32-e0.0001-common_x",
+        "left_error": 0.0005032619175861757,
+        "right_error": 0.000539371536246262,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r32-e0.0001-cyclic",
+        "left_error": 0.0006987284968285039,
+        "right_error": 0.0007525791770849682,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r32-e0.0001-hashed",
+        "left_error": 0.00031585553346750994,
+        "right_error": 0.000348037058987208,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r128-e0.0001-common_x",
+        "left_error": 3.1453869849137406e-05,
+        "right_error": 0.00020236529933935832,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r128-e0.0001-cyclic",
+        "left_error": 0.00023032943759777947,
+        "right_error": 0.00036416299124968586,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r128-e0.0001-hashed",
+        "left_error": 0.00010495896220227728,
+        "right_error": 0.00013660475131230536,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r32-e0.0001-common_x",
+        "left_error": 0.0008614706903775155,
+        "right_error": 0.0008877422988375847,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r32-e0.0001-cyclic",
+        "left_error": 0.0006614184707288837,
+        "right_error": 0.0011039809861469287,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r32-e0.0001-hashed",
+        "left_error": 0.0007171139872969769,
+        "right_error": 0.0010240719108424066,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r128-e0.0001-common_x",
+        "left_error": 5.260650260010226e-05,
+        "right_error": 0.00020701033019016708,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r128-e0.0001-cyclic",
+        "left_error": 0.0001473967820738942,
+        "right_error": 0.0003800947794976503,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r128-e0.0001-hashed",
+        "left_error": 0.00011548753118895444,
+        "right_error": 0.0001180685600137766,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r32-e0.0001-common_x",
+        "left_error": 0.00018161275119822688,
+        "right_error": 0.00027269365230666166,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r32-e0.0001-cyclic",
+        "left_error": 0.0003815878708976816,
+        "right_error": 0.0004757118964552889,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r32-e0.0001-hashed",
+        "left_error": 0.00016886853155897262,
+        "right_error": 0.00020833165111214317,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r128-e0.0001-common_x",
+        "left_error": 9.890933188194137e-06,
+        "right_error": 0.0002002865384168342,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r128-e0.0001-cyclic",
+        "left_error": 0.00020988959341357115,
+        "right_error": 0.0003409284834323776,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r128-e0.0001-hashed",
+        "left_error": 0.00012758531856103765,
+        "right_error": 0.00013971054960275022,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r32-e0.0001-common_x",
+        "left_error": 0.0002561408540371414,
+        "right_error": 0.00032519118992588715,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r32-e0.0001-cyclic",
+        "left_error": 0.0004561545029823791,
+        "right_error": 0.0002908923943068444,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r32-e0.0001-hashed",
+        "left_error": 0.00027397652366631186,
+        "right_error": 0.0002619744787908663,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r128-e0.0001-common_x",
+        "left_error": 1.5781398463953968e-05,
+        "right_error": 0.00020062888747918363,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r128-e0.0001-cyclic",
+        "left_error": 0.0002157823955884944,
+        "right_error": 0.00033873021561348315,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r128-e0.0001-hashed",
+        "left_error": 3.8955211055551707e-05,
+        "right_error": 0.00015597761654544454,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r32-e0.0001-common_x",
+        "left_error": 0.001161359230918141,
+        "right_error": 0.001175260697677362,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r32-e0.0001-cyclic",
+        "left_error": 0.0009690891752071912,
+        "right_error": 0.0010027257033533403,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r32-e0.0001-hashed",
+        "left_error": 0.0011427095573395478,
+        "right_error": 0.001160146582235162,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r128-e0.0001-common_x",
+        "left_error": 7.258495193238317e-05,
+        "right_error": 0.00021248962666521799,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r128-e0.0001-cyclic",
+        "left_error": 0.00012555093740357557,
+        "right_error": 0.00031009196023687214,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r128-e0.0001-hashed",
+        "left_error": 0.00019745955886044285,
+        "right_error": 0.0003180461381508252,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      }
+    ]
+  },
+  "ordinary_control": {
+    "left": "paper_budget",
+    "right": "ordinary_budget",
+    "metric": "observed_error",
+    "cases": 72,
+    "directions": {
+      "lower": 0,
+      "tie": 72,
+      "higher": 0
+    },
+    "median_left_error": 0.00018958026545863704,
+    "median_right_error": 0.00018958026545863704,
+    "mean_left_length": 10,
+    "mean_right_length": 10,
+    "records": [
+      {
+        "id": "d00-r32-e0.0001-common_x",
+        "left_error": 2.5756402412428472e-05,
+        "right_error": 2.5756402412428472e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d00-r32-e0.0001-cyclic",
+        "left_error": 3.0498345608563163e-05,
+        "right_error": 3.0498345608563163e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d00-r32-e0.0001-hashed",
+        "left_error": 0.00035335301020904096,
+        "right_error": 0.00035335301020904096,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d00-r128-e0.0001-common_x",
+        "left_error": 0.00018589022484922355,
+        "right_error": 0.00018589022484922355,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d00-r128-e0.0001-cyclic",
+        "left_error": 0.00018470292337076475,
+        "right_error": 0.00018470292337076475,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d00-r128-e0.0001-hashed",
+        "left_error": 6.170191100062208e-05,
+        "right_error": 6.170191100062208e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r32-e0.0001-common_x",
+        "left_error": 2.225859694500713e-16,
+        "right_error": 2.225859694500713e-16,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r32-e0.0001-cyclic",
+        "left_error": 0.00019956306452346203,
+        "right_error": 0.00019956306452346203,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r32-e0.0001-hashed",
+        "left_error": 0.00013486709795439215,
+        "right_error": 0.00013486709795439215,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r128-e0.0001-common_x",
+        "left_error": 4.440976833850494e-16,
+        "right_error": 4.440976833850494e-16,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r128-e0.0001-cyclic",
+        "left_error": 0.00019997217327644718,
+        "right_error": 0.00019997217327644718,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d01-r128-e0.0001-hashed",
+        "left_error": 0.0001493001824134176,
+        "right_error": 0.0001493001824134176,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r32-e0.0001-common_x",
+        "left_error": 0.0007578403766757886,
+        "right_error": 0.0007578403766757886,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r32-e0.0001-cyclic",
+        "left_error": 0.0007614303054354682,
+        "right_error": 0.0007614303054354682,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r32-e0.0001-hashed",
+        "left_error": 0.0005924616685755731,
+        "right_error": 0.0005924616685755731,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r128-e0.0001-common_x",
+        "left_error": 0.0002348650235422351,
+        "right_error": 0.0002348650235422351,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r128-e0.0001-cyclic",
+        "left_error": 0.00023571579771075146,
+        "right_error": 0.00023571579771075146,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d02-r128-e0.0001-hashed",
+        "left_error": 0.00015853690604448285,
+        "right_error": 0.00015853690604448285,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r32-e0.0001-common_x",
+        "left_error": 0.0005907771404113497,
+        "right_error": 0.0005907771404113497,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r32-e0.0001-cyclic",
+        "left_error": 0.0005985859117745169,
+        "right_error": 0.0005985859117745169,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r32-e0.0001-hashed",
+        "left_error": 0.0007505458561528415,
+        "right_error": 0.0007505458561528415,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r128-e0.0001-common_x",
+        "left_error": 0.00015057642872429234,
+        "right_error": 0.00015057642872429234,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r128-e0.0001-cyclic",
+        "left_error": 0.0001486599864843045,
+        "right_error": 0.0001486599864843045,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d03-r128-e0.0001-hashed",
+        "left_error": 5.8174647450784184e-06,
+        "right_error": 5.8174647450784184e-06,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r32-e0.0001-common_x",
+        "left_error": 0.0006588928131110343,
+        "right_error": 0.0006588928131110343,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r32-e0.0001-cyclic",
+        "left_error": 0.0006632520884585476,
+        "right_error": 0.0006632520884585476,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r32-e0.0001-hashed",
+        "left_error": 0.0006717106144743314,
+        "right_error": 0.0006717106144743314,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r128-e0.0001-common_x",
+        "left_error": 0.00014631919918056,
+        "right_error": 0.00014631919918056,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r128-e0.0001-cyclic",
+        "left_error": 0.0001452398582596282,
+        "right_error": 0.0001452398582596282,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d04-r128-e0.0001-hashed",
+        "left_error": 0.00024053584851533265,
+        "right_error": 0.00024053584851533265,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r32-e0.0001-common_x",
+        "left_error": 0.00035888339675962266,
+        "right_error": 0.00035888339675962266,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r32-e0.0001-cyclic",
+        "left_error": 0.00015881104001363894,
+        "right_error": 0.00015881104001363894,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r32-e0.0001-hashed",
+        "left_error": 0.0004983260152284767,
+        "right_error": 0.0004983260152284767,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r128-e0.0001-common_x",
+        "left_error": 2.1963474857915474e-05,
+        "right_error": 2.1963474857915474e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r128-e0.0001-cyclic",
+        "left_error": 0.00017804105924195584,
+        "right_error": 0.00017804105924195584,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d05-r128-e0.0001-hashed",
+        "left_error": 0.0001430175187834378,
+        "right_error": 0.0001430175187834378,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r32-e0.0001-common_x",
+        "left_error": 9.23248970888113e-05,
+        "right_error": 9.23248970888113e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r32-e0.0001-cyclic",
+        "left_error": 9.812861507211803e-05,
+        "right_error": 9.812861507211803e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r32-e0.0001-hashed",
+        "left_error": 3.4079617247334174e-05,
+        "right_error": 3.4079617247334174e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r128-e0.0001-common_x",
+        "left_error": 0.00019327030606805054,
+        "right_error": 0.00019327030606805054,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r128-e0.0001-cyclic",
+        "left_error": 0.00019473402809920965,
+        "right_error": 0.00019473402809920965,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d06-r128-e0.0001-hashed",
+        "left_error": 8.346484191030429e-05,
+        "right_error": 8.346484191030429e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r32-e0.0001-common_x",
+        "left_error": 0.0005032619175861757,
+        "right_error": 0.0005032619175861757,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r32-e0.0001-cyclic",
+        "left_error": 0.0006987284968285039,
+        "right_error": 0.0006987284968285039,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r32-e0.0001-hashed",
+        "left_error": 0.00031585553346750994,
+        "right_error": 0.00031585553346750994,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r128-e0.0001-common_x",
+        "left_error": 3.1453869849137406e-05,
+        "right_error": 3.1453869849137406e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r128-e0.0001-cyclic",
+        "left_error": 0.00023032943759777947,
+        "right_error": 0.00023032943759777947,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d07-r128-e0.0001-hashed",
+        "left_error": 0.00010495896220227728,
+        "right_error": 0.00010495896220227728,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r32-e0.0001-common_x",
+        "left_error": 0.0008614706903775155,
+        "right_error": 0.0008614706903775155,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r32-e0.0001-cyclic",
+        "left_error": 0.0006614184707288837,
+        "right_error": 0.0006614184707288837,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r32-e0.0001-hashed",
+        "left_error": 0.0007171139872969769,
+        "right_error": 0.0007171139872969769,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r128-e0.0001-common_x",
+        "left_error": 5.260650260010226e-05,
+        "right_error": 5.260650260010226e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r128-e0.0001-cyclic",
+        "left_error": 0.0001473967820738942,
+        "right_error": 0.0001473967820738942,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d08-r128-e0.0001-hashed",
+        "left_error": 0.00011548753118895444,
+        "right_error": 0.00011548753118895444,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r32-e0.0001-common_x",
+        "left_error": 0.00018161275119822688,
+        "right_error": 0.00018161275119822688,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r32-e0.0001-cyclic",
+        "left_error": 0.0003815878708976816,
+        "right_error": 0.0003815878708976816,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r32-e0.0001-hashed",
+        "left_error": 0.00016886853155897262,
+        "right_error": 0.00016886853155897262,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r128-e0.0001-common_x",
+        "left_error": 9.890933188194137e-06,
+        "right_error": 9.890933188194137e-06,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r128-e0.0001-cyclic",
+        "left_error": 0.00020988959341357115,
+        "right_error": 0.00020988959341357115,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d09-r128-e0.0001-hashed",
+        "left_error": 0.00012758531856103765,
+        "right_error": 0.00012758531856103765,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r32-e0.0001-common_x",
+        "left_error": 0.0002561408540371414,
+        "right_error": 0.0002561408540371414,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r32-e0.0001-cyclic",
+        "left_error": 0.0004561545029823791,
+        "right_error": 0.0004561545029823791,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r32-e0.0001-hashed",
+        "left_error": 0.00027397652366631186,
+        "right_error": 0.00027397652366631186,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r128-e0.0001-common_x",
+        "left_error": 1.5781398463953968e-05,
+        "right_error": 1.5781398463953968e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r128-e0.0001-cyclic",
+        "left_error": 0.0002157823955884944,
+        "right_error": 0.0002157823955884944,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d10-r128-e0.0001-hashed",
+        "left_error": 3.8955211055551707e-05,
+        "right_error": 3.8955211055551707e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r32-e0.0001-common_x",
+        "left_error": 0.001161359230918141,
+        "right_error": 0.001161359230918141,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r32-e0.0001-cyclic",
+        "left_error": 0.0009690891752071912,
+        "right_error": 0.0009690891752071912,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r32-e0.0001-hashed",
+        "left_error": 0.0011427095573395478,
+        "right_error": 0.0011427095573395478,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r128-e0.0001-common_x",
+        "left_error": 7.258495193238317e-05,
+        "right_error": 7.258495193238317e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r128-e0.0001-cyclic",
+        "left_error": 0.00012555093740357557,
+        "right_error": 0.00012555093740357557,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "d11-r128-e0.0001-hashed",
+        "left_error": 0.00019745955886044285,
+        "right_error": 0.00019745955886044285,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      }
+    ]
+  },
+  "relative_policy_vs_fixed_distortion": {
+    "left": "paper_relative",
+    "right": "paper_fixed",
+    "metric": "observed_distortion",
+    "cases": 72,
+    "directions": {
+      "lower": 60,
+      "tie": 12,
+      "higher": 0
+    },
+    "median_left_error": 0.0,
+    "median_right_error": 0.00019191254413266853,
+    "mean_left_length": 1,
+    "mean_right_length": 766,
+    "records": [
+      {
+        "id": "d00-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.00020000000000000714,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d00-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399999365,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d00-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00012608156219818994,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d00-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.0001999999999999709,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d00-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000400000368,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d00-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 7.681181393821955e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.00019999999999999822,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000400001252,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00012404749437889995,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.00019999999999999597,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399999848,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d01-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 9.701927450207296e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 2.786663493188806e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000400000707,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 4.770282806291988e-09,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 3.319569520515802e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000400000878,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d02-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00011064578286983669,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.0002000000000000595,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000400000785,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 3.981087657128706e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.0001999999999999971,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399998682,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d03-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 4.366052801455207e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 4.030111529723043e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0002000000039999908,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 8.92133866385245e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 3.8191677296913184e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000400000872,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d04-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 8.890399418257948e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.00019999999999998697,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0002000000040000094,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 4.2402786726950904e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.00019999999999998852,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399999335,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d05-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00014483234789728776,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.0002000000000000278,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399992432,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00013970320560996094,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.00019999999999999383,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0002000000039999976,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d06-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 7.682152390438274e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 3.2862624753624135e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399997327,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00018382508826536616,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 4.329869809497028e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000400001046,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d07-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00013675507716785055,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 2.6201301471265035e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0002000000040000303,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00015364425774082947,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 3.974598725253266e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000400000495,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d08-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 6.185765456519793e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 3.2751603224227825e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399994386,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 1.7460622765504593e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 3.308465065292284e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0002000000039999788,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d09-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00011547006051118352,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.00020000000000001063,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399994839,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00010464091299024588,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 0.00020000000000000811,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.000200000003999971,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d10-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00011890271590299655,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 3.108662429790593e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399998,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 1.656084905580279e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 4.329869824672995e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0002000000039999809,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "d11-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00012272869962917906,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      }
+    ]
+  },
+  "by_noise": {
+    "0": {
+      "left": "paper_budget",
+      "right": "paper_fixed",
+      "metric": "observed_error",
+      "cases": 72,
+      "directions": {
+        "lower": 0,
+        "tie": 72,
+        "higher": 0
+      },
+      "median_left_error": 3.5527308382728e-15,
+      "median_right_error": 3.552752657317574e-15,
+      "mean_left_length": 703,
+      "mean_right_length": 766,
+      "records": [
+        {
+          "id": "d00-r32-e0-common_x",
+          "left_error": 3.996826186492249e-15,
+          "right_error": 3.996826186492249e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r32-e0-cyclic",
+          "left_error": 3.996826186492249e-15,
+          "right_error": 3.996826186492249e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r32-e0-hashed",
+          "left_error": 3.996826186492249e-15,
+          "right_error": 3.996826186492249e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0-common_x",
+          "left_error": 3.552719823923591e-15,
+          "right_error": 3.552719823923591e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0-cyclic",
+          "left_error": 3.552719823923591e-15,
+          "right_error": 3.552719823923591e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0-hashed",
+          "left_error": 3.552719823923591e-15,
+          "right_error": 3.552719823923591e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0-common_x",
+          "left_error": 3.47193597101765e-18,
+          "right_error": 5.4858372222847635e-22,
+          "direction": "tie",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0-cyclic",
+          "left_error": 3.47193597101765e-18,
+          "right_error": 5.4858372222847635e-22,
+          "direction": "tie",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0-hashed",
+          "left_error": 3.47193597101765e-18,
+          "right_error": 5.4858372222847635e-22,
+          "direction": "tie",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0-common_x",
+          "left_error": 1.110561788188362e-16,
+          "right_error": 7.105428734023058e-15,
+          "direction": "tie",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0-cyclic",
+          "left_error": 1.110561788188362e-16,
+          "right_error": 7.105428734023058e-15,
+          "direction": "tie",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0-hashed",
+          "left_error": 1.110561788188362e-16,
+          "right_error": 7.105428734023058e-15,
+          "direction": "tie",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0-common_x",
+          "left_error": 1.7889335846010823e-18,
+          "right_error": 1.7889335846010823e-18,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0-cyclic",
+          "left_error": 1.7889335846010823e-18,
+          "right_error": 1.7889335846010823e-18,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0-hashed",
+          "left_error": 1.7889335846010823e-18,
+          "right_error": 1.7889335846010823e-18,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0-common_x",
+          "left_error": 4.336808689942018e-19,
+          "right_error": 4.336808689942018e-19,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0-cyclic",
+          "left_error": 4.336808689942018e-19,
+          "right_error": 4.336808689942018e-19,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0-hashed",
+          "left_error": 4.336808689942018e-19,
+          "right_error": 4.336808689942018e-19,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0-common_x",
+          "left_error": 7.993695707182141e-15,
+          "right_error": 7.993695707182141e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0-cyclic",
+          "left_error": 7.993695707182141e-15,
+          "right_error": 7.993695707182141e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0-hashed",
+          "left_error": 7.993695707182141e-15,
+          "right_error": 7.993695707182141e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0-common_x",
+          "left_error": 7.10543659073222e-15,
+          "right_error": 7.10543659073222e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0-cyclic",
+          "left_error": 7.10543659073222e-15,
+          "right_error": 7.10543659073222e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0-hashed",
+          "left_error": 7.10543659073222e-15,
+          "right_error": 7.10543659073222e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0-common_x",
+          "left_error": 1.0436151948030809e-14,
+          "right_error": 1.0436151948030809e-14,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0-cyclic",
+          "left_error": 1.0436151948030809e-14,
+          "right_error": 1.0436151948030809e-14,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0-hashed",
+          "left_error": 1.0436151948030809e-14,
+          "right_error": 1.0436151948030809e-14,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0-common_x",
+          "left_error": 7.10542758198101e-15,
+          "right_error": 7.10542758198101e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0-cyclic",
+          "left_error": 7.10542758198101e-15,
+          "right_error": 7.10542758198101e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0-hashed",
+          "left_error": 7.10542758198101e-15,
+          "right_error": 7.10542758198101e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0-common_x",
+          "left_error": 7.105455363399809e-15,
+          "right_error": 7.105455363399809e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0-cyclic",
+          "left_error": 7.105455363399809e-15,
+          "right_error": 7.105455363399809e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0-hashed",
+          "left_error": 7.105455363399809e-15,
+          "right_error": 7.105455363399809e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0-common_x",
+          "left_error": 6.505235093025297e-19,
+          "right_error": 6.505235093025297e-19,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0-cyclic",
+          "left_error": 6.505235093025297e-19,
+          "right_error": 6.505235093025297e-19,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0-hashed",
+          "left_error": 6.505235093025297e-19,
+          "right_error": 6.505235093025297e-19,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0-common_x",
+          "left_error": 3.55274185262201e-15,
+          "right_error": 3.55274185262201e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0-cyclic",
+          "left_error": 3.55274185262201e-15,
+          "right_error": 3.55274185262201e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0-hashed",
+          "left_error": 3.55274185262201e-15,
+          "right_error": 3.55274185262201e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0-common_x",
+          "left_error": 3.552713788091965e-15,
+          "right_error": 3.552713788091965e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0-cyclic",
+          "left_error": 3.552713788091965e-15,
+          "right_error": 3.552713788091965e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0-hashed",
+          "left_error": 3.552713788091965e-15,
+          "right_error": 3.552713788091965e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0-common_x",
+          "left_error": 7.993630058875402e-15,
+          "right_error": 7.993630058875402e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0-cyclic",
+          "left_error": 7.993630058875402e-15,
+          "right_error": 7.993630058875402e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0-hashed",
+          "left_error": 7.993630058875402e-15,
+          "right_error": 7.993630058875402e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0-common_x",
+          "left_error": 1.7763591786784072e-15,
+          "right_error": 1.7763591786784072e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0-cyclic",
+          "left_error": 1.7763591786784072e-15,
+          "right_error": 1.7763591786784072e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0-hashed",
+          "left_error": 1.7763591786784072e-15,
+          "right_error": 1.7763591786784072e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0-common_x",
+          "left_error": 4.757538556064671e-17,
+          "right_error": 4.757538556064671e-17,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0-cyclic",
+          "left_error": 4.757538556064671e-17,
+          "right_error": 4.757538556064671e-17,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0-hashed",
+          "left_error": 4.757538556064671e-17,
+          "right_error": 4.757538556064671e-17,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0-common_x",
+          "left_error": 3.5527149807890084e-15,
+          "right_error": 3.5527149807890084e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0-cyclic",
+          "left_error": 3.5527149807890084e-15,
+          "right_error": 3.5527149807890084e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0-hashed",
+          "left_error": 3.5527149807890084e-15,
+          "right_error": 3.5527149807890084e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0-common_x",
+          "left_error": 3.5527634620131375e-15,
+          "right_error": 3.5527634620131375e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0-cyclic",
+          "left_error": 3.5527634620131375e-15,
+          "right_error": 3.5527634620131375e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0-hashed",
+          "left_error": 3.5527634620131375e-15,
+          "right_error": 3.5527634620131375e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0-common_x",
+          "left_error": 5.329073268302275e-15,
+          "right_error": 5.329073268302275e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0-cyclic",
+          "left_error": 5.329073268302275e-15,
+          "right_error": 5.329073268302275e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0-hashed",
+          "left_error": 5.329073268302275e-15,
+          "right_error": 5.329073268302275e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0-common_x",
+          "left_error": 4.4409031759448166e-15,
+          "right_error": 4.4409031759448166e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0-cyclic",
+          "left_error": 4.4409031759448166e-15,
+          "right_error": 4.4409031759448166e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0-hashed",
+          "left_error": 4.4409031759448166e-15,
+          "right_error": 4.4409031759448166e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0-common_x",
+          "left_error": 3.552714742968603e-15,
+          "right_error": 3.552714742968603e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0-cyclic",
+          "left_error": 3.552714742968603e-15,
+          "right_error": 3.552714742968603e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0-hashed",
+          "left_error": 3.552714742968603e-15,
+          "right_error": 3.552714742968603e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0-common_x",
+          "left_error": 5.551667266121367e-15,
+          "right_error": 5.551667266121367e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0-cyclic",
+          "left_error": 5.551667266121367e-15,
+          "right_error": 5.551667266121367e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0-hashed",
+          "left_error": 5.551667266121367e-15,
+          "right_error": 5.551667266121367e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0-common_x",
+          "left_error": 1.1113405456820008e-16,
+          "right_error": 1.1113405456820008e-16,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0-cyclic",
+          "left_error": 1.1113405456820008e-16,
+          "right_error": 1.1113405456820008e-16,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0-hashed",
+          "left_error": 1.1113405456820008e-16,
+          "right_error": 1.1113405456820008e-16,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        }
+      ]
+    },
+    "0.000001": {
+      "left": "paper_budget",
+      "right": "paper_fixed",
+      "metric": "observed_error",
+      "cases": 72,
+      "directions": {
+        "lower": 13,
+        "tie": 13,
+        "higher": 46
+      },
+      "median_left_error": 1.9999960606342934e-06,
+      "median_right_error": 1.919144833891926e-06,
+      "mean_left_length": 32.5,
+      "mean_right_length": 766,
+      "records": [
+        {
+          "id": "d00-r32-e0.000001-common_x",
+          "left_error": 1.9999994843564625e-06,
+          "right_error": 1.9999999999683285e-06,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r32-e0.000001-cyclic",
+          "left_error": 1.9999909780541783e-06,
+          "right_error": 2.0000000000382494e-06,
+          "direction": "lower",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r32-e0.000001-hashed",
+          "left_error": 1.2609805597688016e-06,
+          "right_error": 1.2609750392333134e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0.000001-common_x",
+          "left_error": 1.2112150864729567e-05,
+          "right_error": 2.0000000000108318e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0.000001-cyclic",
+          "left_error": 1.2124025717097356e-05,
+          "right_error": 2.000000000013966e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0.000001-hashed",
+          "left_error": 1.3353932326148891e-05,
+          "right_error": 7.682202481431823e-07,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0.000001-common_x",
+          "left_error": 1.8689385183696105e-17,
+          "right_error": 1.9999999999990093e-06,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0.000001-cyclic",
+          "left_error": 1.9956578344891627e-06,
+          "right_error": 2.000000000004422e-06,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0.000001-hashed",
+          "left_error": 1.3486173739091966e-06,
+          "right_error": 1.240348621671751e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0.000001-common_x",
+          "left_error": 4.440892099017616e-16,
+          "right_error": 1.9999999999996874e-06,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0.000001-cyclic",
+          "left_error": 1.9997285632015787e-06,
+          "right_error": 2.0000000000036536e-06,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0.000001-hashed",
+          "left_error": 1.493055994896434e-06,
+          "right_error": 9.701430024437387e-07,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0.000001-common_x",
+          "left_error": 1.3055674604540417e-11,
+          "right_error": 1.2323790412918623e-14,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0.000001-cyclic",
+          "left_error": 1.999957220957689e-06,
+          "right_error": 1.9999999999688507e-06,
+          "direction": "lower",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0.000001-hashed",
+          "left_error": 3.22590253190167e-11,
+          "right_error": 4.773532540704237e-13,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0.000001-common_x",
+          "left_error": 3.687711007238954e-05,
+          "right_error": 3.463897994438331e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0.000001-cyclic",
+          "left_error": 3.688561867060907e-05,
+          "right_error": 1.9999999999888115e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0.000001-hashed",
+          "left_error": 3.611353951107328e-05,
+          "right_error": 1.106740288484379e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0.000001-common_x",
+          "left_error": 2.0000241451026593e-06,
+          "right_error": 1.9999999999440394e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0.000001-cyclic",
+          "left_error": 1.9999586415115763e-06,
+          "right_error": 2.0000000000625317e-06,
+          "direction": "lower",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0.000001-hashed",
+          "left_error": 3.980664172527341e-07,
+          "right_error": 3.9801581494892034e-07,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0.000001-common_x",
+          "left_error": 2.0000000013612903e-06,
+          "right_error": 1.9999999999934888e-06,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0.000001-cyclic",
+          "left_error": 1.999999015776065e-06,
+          "right_error": 1.9999999999948834e-06,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0.000001-hashed",
+          "left_error": 4.36437958053049e-07,
+          "right_error": 4.364374751754283e-07,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0.000001-common_x",
+          "left_error": 3.1555216796561633e-11,
+          "right_error": 2.253765534381508e-14,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0.000001-cyclic",
+          "left_error": 2.00011071360187e-06,
+          "right_error": 1.9999999999688583e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0.000001-hashed",
+          "left_error": 8.919448879592838e-07,
+          "right_error": 8.919547835199786e-07,
+          "direction": "lower",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0.000001-common_x",
+          "left_error": 2.472567212605983e-15,
+          "right_error": 2.34257427963621e-14,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0.000001-cyclic",
+          "left_error": 2.0000012007002045e-06,
+          "right_error": 2.0000000000157005e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0.000001-hashed",
+          "left_error": 8.888910300564653e-07,
+          "right_error": 8.888903990525461e-07,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0.000001-common_x",
+          "left_error": 1.9999959263987596e-06,
+          "right_error": 2.0000000000238426e-06,
+          "direction": "lower",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0.000001-cyclic",
+          "left_error": 2.000029423166176e-06,
+          "right_error": 2.0000000000157014e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0.000001-hashed",
+          "left_error": 4.2401391449545287e-07,
+          "right_error": 4.239994391508698e-07,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0.000001-common_x",
+          "left_error": 2.2579474369743432e-05,
+          "right_error": 2.0000000000073585e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0.000001-cyclic",
+          "left_error": 2.0579429196255116e-05,
+          "right_error": 2.0000000000026884e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0.000001-hashed",
+          "left_error": 2.379019352060096e-05,
+          "right_error": 1.4485694513229445e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0.000001-common_x",
+          "left_error": 2.000000016600836e-06,
+          "right_error": 2.000000000034245e-06,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0.000001-cyclic",
+          "left_error": 2.000001567097294e-06,
+          "right_error": 1.9999999999792654e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0.000001-hashed",
+          "left_error": 1.3970710479159052e-06,
+          "right_error": 1.3970705572250564e-06,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0.000001-common_x",
+          "left_error": 4.734861597491335e-06,
+          "right_error": 1.999999999988283e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0.000001-cyclic",
+          "left_error": 4.720221973386272e-06,
+          "right_error": 1.999999999982739e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0.000001-hashed",
+          "left_error": 7.5022193274885214e-06,
+          "right_error": 7.682212191797039e-07,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0.000001-common_x",
+          "left_error": 1.3729951248640534e-11,
+          "right_error": 2.253755817679094e-14,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0.000001-cyclic",
+          "left_error": 1.9999408373628125e-06,
+          "right_error": 2.000000000066003e-06,
+          "direction": "lower",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0.000001-hashed",
+          "left_error": 1.838308760828753e-06,
+          "right_error": 1.838289667867829e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0.000001-common_x",
+          "left_error": 3.146134523999802e-05,
+          "right_error": 2.7311487845937244e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0.000001-cyclic",
+          "left_error": 3.345009607402567e-05,
+          "right_error": 2.000000000014833e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0.000001-hashed",
+          "left_error": 3.0097238964695965e-05,
+          "right_error": 1.3675271559374655e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0.000001-common_x",
+          "left_error": 1.396731479950897e-10,
+          "right_error": 1.5432120910745116e-14,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0.000001-cyclic",
+          "left_error": 2.0001392382796373e-06,
+          "right_error": 1.999999999916023e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0.000001-hashed",
+          "left_error": 1.5364917322364604e-06,
+          "right_error": 1.5364425592004668e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0.000001-common_x",
+          "left_error": 1.4319514521539282e-12,
+          "right_error": 2.6645353920311454e-14,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0.000001-cyclic",
+          "left_error": 2.000001379037539e-06,
+          "right_error": 1.999999999992077e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0.000001-hashed",
+          "left_error": 6.188508272267289e-07,
+          "right_error": 6.188499852525853e-07,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0.000001-common_x",
+          "left_error": 3.764493896431374e-12,
+          "right_error": 2.0317302738480618e-14,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0.000001-cyclic",
+          "left_error": 1.9999961948698273e-06,
+          "right_error": 1.999999999989686e-06,
+          "direction": "lower",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0.000001-hashed",
+          "left_error": 1.7474009820806292e-07,
+          "right_error": 1.7473946525734778e-07,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0.000001-common_x",
+          "left_error": 1.1817659332468251e-05,
+          "right_error": 2.9753977484521406e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0.000001-cyclic",
+          "left_error": 1.3817643085604564e-05,
+          "right_error": 2.0000000000053803e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0.000001-hashed",
+          "left_error": 1.299460692243623e-05,
+          "right_error": 1.1547005383863065e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0.000001-common_x",
+          "left_error": 1.999999766262896e-06,
+          "right_error": 2.0000000000238397e-06,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0.000001-cyclic",
+          "left_error": 2.000006399047744e-06,
+          "right_error": 2.0000000000486543e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0.000001-hashed",
+          "left_error": 1.0464088895557212e-06,
+          "right_error": 1.0464091298288478e-06,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0.000001-common_x",
+          "left_error": 1.6081527220730964e-05,
+          "right_error": 2.000000000025576e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0.000001-cyclic",
+          "left_error": 1.8081535282694836e-05,
+          "right_error": 2.0000000000000867e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0.000001-hashed",
+          "left_error": 1.6313583592937174e-05,
+          "right_error": 1.1892681984612821e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0.000001-common_x",
+          "left_error": 1.0589582683963242e-10,
+          "right_error": 2.2093460604545504e-14,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0.000001-cyclic",
+          "left_error": 1.999959265521552e-06,
+          "right_error": 1.999999999944576e-06,
+          "direction": "lower",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0.000001-hashed",
+          "left_error": 1.657195247663924e-07,
+          "right_error": 1.655220507081663e-07,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0.000001-common_x",
+          "left_error": 6.7040693297808144e-15,
+          "right_error": 3.1419327299559366e-14,
+          "direction": "tie",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0.000001-cyclic",
+          "left_error": 1.9999977778817183e-06,
+          "right_error": 1.999999999995751e-06,
+          "direction": "lower",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0.000001-hashed",
+          "left_error": 1.227147146011644e-06,
+          "right_error": 1.2271454121885183e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        }
+      ]
+    },
+    "0.0001": {
+      "left": "paper_budget",
+      "right": "paper_fixed",
+      "metric": "observed_error",
+      "cases": 72,
+      "directions": {
+        "lower": 27,
+        "tie": 0,
+        "higher": 45
+      },
+      "median_left_error": 0.00018958026545863704,
+      "median_right_error": 0.00019191254413267363,
+      "mean_left_length": 10,
+      "mean_right_length": 766,
+      "records": [
+        {
+          "id": "d00-r32-e0.0001-common_x",
+          "left_error": 2.5756402412428472e-05,
+          "right_error": 0.00020000000000001717,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r32-e0.0001-cyclic",
+          "left_error": 3.0498345608563163e-05,
+          "right_error": 0.00020000000400000365,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r32-e0.0001-hashed",
+          "left_error": 0.00035335301020904096,
+          "right_error": 0.0001260815621981793,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0.0001-common_x",
+          "left_error": 0.00018589022484922355,
+          "right_error": 0.00019999999999996447,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0.0001-cyclic",
+          "left_error": 0.00018470292337076475,
+          "right_error": 0.00020000000399999726,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0.0001-hashed",
+          "left_error": 6.170191100062208e-05,
+          "right_error": 7.681181393821336e-05,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0.0001-common_x",
+          "left_error": 2.225859694500713e-16,
+          "right_error": 0.00019999999999999822,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0.0001-cyclic",
+          "left_error": 0.00019956306452346203,
+          "right_error": 0.00020000000400001252,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0.0001-hashed",
+          "left_error": 0.00013486709795439215,
+          "right_error": 0.00012404749437889995,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0.0001-common_x",
+          "left_error": 4.440976833850494e-16,
+          "right_error": 0.00019999999999999527,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0.0001-cyclic",
+          "left_error": 0.00019997217327644718,
+          "right_error": 0.00020000000399999777,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0.0001-hashed",
+          "left_error": 0.0001493001824134176,
+          "right_error": 9.70192745020726e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0.0001-common_x",
+          "left_error": 0.0007578403766757886,
+          "right_error": 2.7866635671406306e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0.0001-cyclic",
+          "left_error": 0.0007614303054354682,
+          "right_error": 0.00020000000400000707,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0.0001-hashed",
+          "left_error": 0.0005924616685755731,
+          "right_error": 4.770282806292061e-09,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0.0001-common_x",
+          "left_error": 0.0002348650235422351,
+          "right_error": 3.3195695273412814e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0.0001-cyclic",
+          "left_error": 0.00023571579771075146,
+          "right_error": 0.00020000000400000878,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0.0001-hashed",
+          "left_error": 0.00015853690604448285,
+          "right_error": 0.00011064578286983669,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0.0001-common_x",
+          "left_error": 0.0005907771404113497,
+          "right_error": 0.000200000000000024,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0.0001-cyclic",
+          "left_error": 0.0005985859117745169,
+          "right_error": 0.00020000000399997235,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0.0001-hashed",
+          "left_error": 0.0007505458561528415,
+          "right_error": 3.98108765712522e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0.0001-common_x",
+          "left_error": 0.00015057642872429234,
+          "right_error": 0.0002000000000000042,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0.0001-cyclic",
+          "left_error": 0.0001486599864843045,
+          "right_error": 0.00020000000399999392,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0.0001-hashed",
+          "left_error": 5.8174647450784184e-06,
+          "right_error": 4.366052801455973e-05,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0.0001-common_x",
+          "left_error": 0.0006588928131110343,
+          "right_error": 2.986500947091879e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0.0001-cyclic",
+          "left_error": 0.0006632520884585476,
+          "right_error": 0.00020000000399996546,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0.0001-hashed",
+          "left_error": 0.0006717106144743314,
+          "right_error": 8.921338663854831e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0.0001-common_x",
+          "left_error": 0.00014631919918056,
+          "right_error": 4.52971031032985e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0.0001-cyclic",
+          "left_error": 0.0001452398582596282,
+          "right_error": 0.00020000000400000945,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0.0001-hashed",
+          "left_error": 0.00024053584851533265,
+          "right_error": 8.890399418257979e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0.0001-common_x",
+          "left_error": 0.00035888339675962266,
+          "right_error": 0.00019999999999997236,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0.0001-cyclic",
+          "left_error": 0.00015881104001363894,
+          "right_error": 0.00020000000399999482,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0.0001-hashed",
+          "left_error": 0.0004983260152284767,
+          "right_error": 4.2402786726964626e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0.0001-common_x",
+          "left_error": 2.1963474857915474e-05,
+          "right_error": 0.00019999999999998852,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0.0001-cyclic",
+          "left_error": 0.00017804105924195584,
+          "right_error": 0.00020000000399999335,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0.0001-hashed",
+          "left_error": 0.0001430175187834378,
+          "right_error": 0.00014483234789728776,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0.0001-common_x",
+          "left_error": 9.23248970888113e-05,
+          "right_error": 0.0002000000000000413,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0.0001-cyclic",
+          "left_error": 9.812861507211803e-05,
+          "right_error": 0.00020000000399993781,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0.0001-hashed",
+          "left_error": 3.4079617247334174e-05,
+          "right_error": 0.00013970320560997458,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0.0001-common_x",
+          "left_error": 0.00019327030606805054,
+          "right_error": 0.00019999999999999348,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0.0001-cyclic",
+          "left_error": 0.00019473402809920965,
+          "right_error": 0.00020000000399999726,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0.0001-hashed",
+          "left_error": 8.346484191030429e-05,
+          "right_error": 7.68215239043826e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0.0001-common_x",
+          "left_error": 0.0005032619175861757,
+          "right_error": 2.4869056269008837e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0.0001-cyclic",
+          "left_error": 0.0006987284968285039,
+          "right_error": 0.00020000000399995513,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0.0001-hashed",
+          "left_error": 0.00031585553346750994,
+          "right_error": 0.0001838250882653828,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0.0001-common_x",
+          "left_error": 3.1453869849137406e-05,
+          "right_error": 4.152234132552227e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0.0001-cyclic",
+          "left_error": 0.00023032943759777947,
+          "right_error": 0.00020000000400000937,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0.0001-hashed",
+          "left_error": 0.00010495896220227728,
+          "right_error": 0.00013675507716785133,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0.0001-common_x",
+          "left_error": 0.0008614706903775155,
+          "right_error": 2.6201282364254896e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0.0001-cyclic",
+          "left_error": 0.0006614184707288837,
+          "right_error": 0.00020000000399998495,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0.0001-hashed",
+          "left_error": 0.0007171139872969769,
+          "right_error": 0.0001536442577407841,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0.0001-common_x",
+          "left_error": 5.260650260010226e-05,
+          "right_error": 3.619327400557278e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0.0001-cyclic",
+          "left_error": 0.0001473967820738942,
+          "right_error": 0.00020000000400000715,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0.0001-hashed",
+          "left_error": 0.00011548753118895444,
+          "right_error": 6.185765456519522e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0.0001-common_x",
+          "left_error": 0.00018161275119822688,
+          "right_error": 2.919890155510285e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0.0001-cyclic",
+          "left_error": 0.0003815878708976816,
+          "right_error": 0.0002000000039999608,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0.0001-hashed",
+          "left_error": 0.00016886853155897262,
+          "right_error": 1.7460622765487273e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0.0001-common_x",
+          "left_error": 9.890933188194137e-06,
+          "right_error": 3.841371879424645e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0.0001-cyclic",
+          "left_error": 0.00020988959341357115,
+          "right_error": 0.00020000000399998452,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0.0001-hashed",
+          "left_error": 0.00012758531856103765,
+          "right_error": 0.00011547006051118904,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0.0001-common_x",
+          "left_error": 0.0002561408540371414,
+          "right_error": 0.00020000000000001017,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0.0001-cyclic",
+          "left_error": 0.0004561545029823791,
+          "right_error": 0.00020000000399994792,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0.0001-hashed",
+          "left_error": 0.00027397652366631186,
+          "right_error": 0.00010464091299024563,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0.0001-common_x",
+          "left_error": 1.5781398463953968e-05,
+          "right_error": 0.00020000000000000763,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0.0001-cyclic",
+          "left_error": 0.0002157823955884944,
+          "right_error": 0.0002000000039999705,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0.0001-hashed",
+          "left_error": 3.8955211055551707e-05,
+          "right_error": 0.00011890271590299591,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0.0001-common_x",
+          "left_error": 0.001161359230918141,
+          "right_error": 2.5535253325187966e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0.0001-cyclic",
+          "left_error": 0.0009690891752071912,
+          "right_error": 0.00020000000399996554,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0.0001-hashed",
+          "left_error": 0.0011427095573395478,
+          "right_error": 1.6560849055788863e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0.0001-common_x",
+          "left_error": 7.258495193238317e-05,
+          "right_error": 4.3409720262843753e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0.0001-cyclic",
+          "left_error": 0.00012555093740357557,
+          "right_error": 0.00020000000399998265,
+          "direction": "lower",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0.0001-hashed",
+          "left_error": 0.00019745955886044285,
+          "right_error": 0.00012272869962917735,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        }
+      ]
+    },
+    "0.01": {
+      "left": "paper_budget",
+      "right": "paper_fixed",
+      "metric": "observed_error",
+      "cases": 72,
+      "directions": {
+        "lower": 26,
+        "tie": 0,
+        "higher": 46
+      },
+      "median_left_error": 0.019533187967127556,
+      "median_right_error": 0.019173729109459692,
+      "mean_left_length": 1,
+      "mean_right_length": 766,
+      "records": [
+        {
+          "id": "d00-r32-e0.01-common_x",
+          "left_error": 0.03125381632801867,
+          "right_error": 0.02,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r32-e0.01-cyclic",
+          "left_error": 0.03125381632801867,
+          "right_error": 0.0200040035250852,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r32-e0.01-hashed",
+          "left_error": 0.03125381632801867,
+          "right_error": 0.012452975705548168,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0.01-common_x",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.020000000000000094,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.020004003901043402,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d00-r128-e0.01-hashed",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.007579358743554202,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.020000000000000146,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.0200040057847521,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.012533120580808275,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0.01-common_x",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.020000000000000046,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.02000400421609689,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d01-r128-e0.01-hashed",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.009753194375299899,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 1.154691617348482e-14,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.0200040028051649,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 4.705090337283362e-05,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0.01-common_x",
+          "left_error": 0.007812559606236447,
+          "right_error": 7.993806793276507e-15,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.020004003794288416,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d02-r128-e0.01-hashed",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.010787702201441731,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.020000000000000042,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.02000400298715483,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.00407420830938041,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0.01-common_x",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.020000000000000056,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.02000400383434638,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d03-r128-e0.01-hashed",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.004536766195612195,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 1.2656555227544582e-14,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.020004003955524652,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.009108981710672887,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0.01-common_x",
+          "left_error": 0.007812559606236448,
+          "right_error": 9.54821333918749e-15,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.020004004094160303,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d04-r128-e0.01-hashed",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.009043717025124425,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.02000000000000014,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.020004005089483853,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.004268717067898134,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0.01-common_x",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.020000000000000056,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.020004004185538184,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d05-r128-e0.01-hashed",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.014244700667312,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.020000000000000115,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.020004004304462072,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.01393339729669173,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0.01-common_x",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.020000000000000094,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.0200040040814576,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d06-r128-e0.01-hashed",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.007676132638863773,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 1.0436531554606827e-14,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.020004004033433987,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.018347458218919387,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0.01-common_x",
+          "left_error": 0.007812559606236448,
+          "right_error": 5.99522865982674e-15,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.020004003939953822,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d07-r128-e0.01-hashed",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.01370039033750568,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 2.4417838525666656e-14,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.02000400386181847,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.015366260446690495,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0.01-common_x",
+          "left_error": 0.007812559606236448,
+          "right_error": 5.0522394917463214e-15,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.020004004064889763,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d08-r128-e0.01-hashed",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.005916973216491317,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 2.0802266378401092e-14,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.020004003611807635,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.0016148818764319102,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0.01-common_x",
+          "left_error": 0.007812559606236448,
+          "right_error": 1.1570121465977781e-14,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.020004003872080893,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d09-r128-e0.01-hashed",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.011553634090708366,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.02000000000000005,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.020004004393679067,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.010464097379950615,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0.01-common_x",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.020000000000000094,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.020004004123583365,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d10-r128-e0.01-hashed",
+          "left_error": 0.007812559606236447,
+          "right_error": 0.011656831278918289,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0.01-common_x",
+          "left_error": 0.031253816328018665,
+          "right_error": 1.4433468285478445e-14,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0.01-cyclic",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.02000400275287432,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r32-e0.01-hashed",
+          "left_error": 0.031253816328018665,
+          "right_error": 0.0017440664228719606,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0.01-common_x",
+          "left_error": 0.007812559606236448,
+          "right_error": 6.66164738640241e-15,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0.01-cyclic",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.020004003821354272,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "d11-r128-e0.01-hashed",
+          "left_error": 0.007812559606236448,
+          "right_error": 0.012415643161074567,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        }
+      ]
+    }
+  },
+  "relative_policy_choices": {
+    "0": {
+      "paper-n9-X": 30,
+      "paper-n3-X": 6,
+      "paper-n9-Y": 24,
+      "paper-n9-Z": 12
+    },
+    "0.000001": {
+      "paper-n3-X": 30,
+      "paper-n3-Y": 24,
+      "paper-n3-Z": 18
+    },
+    "0.0001": {
+      "paper-n1-X": 72
+    },
+    "0.01": {
+      "paper-n1-X": 72
+    }
+  },
+  "empty_control": "All empty words have zero length and zero identity residual. This audit is not an identity compiler comparison or full synthesis result.",
+  "scope": "Complete authored dependent coherent-error census; no population inference, hardware trial or full compilation/asymptotic result.",
+  "ordinary_control_exact_choice_tie": true
+}

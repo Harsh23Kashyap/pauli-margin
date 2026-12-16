@@ -1,0 +1,9 @@
+{
+  "files": {
+    "SYMMETRIC_FOLLOWUP.md": "85219c71b2723275f823977d502e5547bcec6c27c2fc13f0f728f90bcd59cf5f",
+    "symmetric-cohort.json": "c40a914628d5709e31213230b4cd0e03324604b81f6ef4118d92b92ccf37fe32",
+    "run_symmetric.py": "3ad502100aee571be655c3912fd21fa7fd1f04e82ec7bdc47933208400a6f900",
+    "validate_symmetric.py": "4d67e7c030869e6fa78476eaa9923f0395d2e80318d20e0920eda70d94a5f282"
+  },
+  "state": "Afteroriginalprimaryanalysis,beforefollowup execution/outcomes; originalprimaryretained."
+}

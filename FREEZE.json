@@ -1,0 +1,24 @@
+{
+  "files": {
+    "PROTOCOL.md": "135d8e7c3da913eae5a3e769a4799ca83f65ac13fcc8d691092053eed05d91e2",
+    "PROTOCOL_DRAFT.md": "d8fb5e8094ca5925f9014f00923b50c35ff3aa2d7106e2523a143882c2f5fe53",
+    "INTERPRETATION_AMENDMENT.md": "5d8fb2b7d3d7ba2558ed96ce5da7b7ebc5e4b2ea520b89635471d8d4a9f58f2c",
+    "SOURCE_PIN.json": "749e7fe35b3237819ffebfe4b8e8884979977a6e04bb984d768c64be27d7f6b2",
+    "cohort.json": "f67ba5ead59afd9b15aa77cd0fdb2ab749b8c08c81852f99e758805c328092fb",
+    "intervals.py": "7002a1379989341a866740f0f8f2186b545873889c14ca9448d6821511ba2420",
+    "words.py": "8dba7d56f458e03af5c6b625e02acbebecdaaac203b3a58ee3a93400843dc33c",
+    "simulate.py": "b9cef3bf1e5c7a1e5aa082e33b45661da1e83ee949fa76f6af12edcfe69b6a50",
+    "prepare.py": "bc508b56fe3db5e1b9f3c7f57d1831a87dc5c098546f9ca436cc26e567f56b2e",
+    "run_first.py": "f0d733aa4c58267dc01a192beb25d7774cdaacb4159468a754e649c15761cebf",
+    "check_unused.py": "8e2cf75be29aa3750735032657739a4e3f48c92a4a4820a0e27f12a2167679b7",
+    "check_intervals.py": "7bcf128d437d9ff59cf3aa38d940a8466bb42e48150a83fd84ecb8c63651904d",
+    "validate.py": "80cd2ada210fab329e46289ae2f869df970b1a1d343aadd214ab8b4e59f04dcd",
+    "requirements.txt": "a1c71b8a00ab3ef61fba632a454066f7635707e4c9c848e59b51e089d8793987"
+  },
+  "state": "Before first cohort execution/outcome inspection; disjointunusedfixtures passed.",
+  "primary_cases": 72,
+  "total_cases": 288,
+  "primary_delta": "0.0001",
+  "policy_selection_uses_noise_direction": false,
+  "added_controls": "Empty identity, ordinary identicalboundselection, relativequarter-distortion eligibility; alldeclaredbeforeoutcomes."
+}

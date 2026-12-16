@@ -1,0 +1,11 @@
+# Pauli Margin — design contract
+
+Purpose: inspect what survives imperfect Pauli gates in finite self-correcting words. The original primary result leads: 27 lower residuals and 45 higher residuals under the shorter rule; no uniformly better compiler claim. The gate-count reduction is subordinate. A separate symmetric-seed follow-up remains explicitly post-primary.
+
+A precise workshop aesthetic: light mineral paper, dark petrol ink, muted brass highlights, actual three-axis vector or quaternion geometry rather than a stock quantum illustration. Distinct from Alarm Ledger's steel/burgundy instrument panel and Witness Planner's cream/indigo editorial layout. Use licensed local fonts with provenance. No gradients, empty ornaments or identical card grid.
+
+Application: saved-case selection across the original 288 and follow-up 48 cases; meaningful controls for noise, profile, radius and direction. Policy choices expose the fixed source word, bound minimizer, older strong controls, relative-distortion rule and empty identity. Show literal gate count, exact source equation, ideal interval, simulated residual with floor, and conditional gate-error contribution. A finite depth replay advances among stored candidate levels, never fabricates a live quantum experiment. A log chart should distinguish ideal residual, observed simulated residual and bound; explicitly label censored values and unresolved nontriviality.
+
+Keep the opening short. Put every paper/method/assumption caveat in progressively disclosed evidence sections, with the core bounds visible beside decisions. Local notes and actual JSON/text/escaped HTML exports include selected case/policy, word, source references and assumptions. No email or data sends. Loading/checksum error hides controls and offers same-page Retry.
+
+Use the shared local presentation toolbar, protected source/styles editor, 200% text, light/dark theme, keyboard skip/focus and internal scroll regions. Verify native rendered UI, every policy/control, broad case selection against raw projection, selected exports and recovery. Record spoken-reader/OS reduced-motion/full-SVG/print/drag/multibrowser gaps honestly. Preserve all frozen scientific files and original first outputs. Public code must be a curated release; omit PDFs, private identity/QA/history, environment and duplicate progress logs.

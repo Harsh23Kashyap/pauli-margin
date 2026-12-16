@@ -1,0 +1,9 @@
+{
+  "paper": "https://arxiv.org/abs/2610.03655v1",
+  "pdf": "https://arxiv.org/pdf/2610.03655v1",
+  "sha256": "f6dc8a67db27b29d5f3a4eb9f34f5b43375e44282d489bf0f297555b47056d7b",
+  "pages": 31,
+  "extracted_lines": 1762,
+  "target": "Equation2, Fact3.6, Lemma3.4: finite Pauli self-correction words. FullAlgorithms1\u20134 not yet implemented.",
+  "source_code": "No code link observed on inspected faculty/paper pages; no claim that no source repository exists."
+}

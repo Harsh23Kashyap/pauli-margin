@@ -1,0 +1,1397 @@
+{
+  "cases": [
+    {
+      "id": "symmetric-r32-e0-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          -7,
+          -2,
+          3
+        ],
+        [
+          -2,
+          4,
+          -1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0.000001-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0.000001",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0.000001-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0.000001",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0.000001-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0.000001",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          -7,
+          -2,
+          3
+        ],
+        [
+          -2,
+          4,
+          -1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0.0001-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0.0001",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0.0001-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0.0001",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0.0001-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0.0001",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          -7,
+          -2,
+          3
+        ],
+        [
+          -2,
+          4,
+          -1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0.01-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0.01",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0.01-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0.01",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r32-e0.01-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 32,
+      "delta": "0.01",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          -7,
+          -2,
+          3
+        ],
+        [
+          -2,
+          4,
+          -1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          5,
+          7,
+          4
+        ],
+        [
+          -3,
+          -1,
+          2
+        ],
+        [
+          -1,
+          7,
+          -6
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0.000001-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0.000001",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0.000001-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0.000001",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0.000001-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0.000001",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          5,
+          7,
+          4
+        ],
+        [
+          -3,
+          -1,
+          2
+        ],
+        [
+          -1,
+          7,
+          -6
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0.0001-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0.0001",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0.0001-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0.0001",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0.0001-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0.0001",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          5,
+          7,
+          4
+        ],
+        [
+          -3,
+          -1,
+          2
+        ],
+        [
+          -1,
+          7,
+          -6
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0.01-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0.01",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0.01-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0.01",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r64-e0.01-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 64,
+      "delta": "0.01",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          5,
+          7,
+          4
+        ],
+        [
+          -3,
+          -1,
+          2
+        ],
+        [
+          -1,
+          7,
+          -6
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          9,
+          -3,
+          5
+        ],
+        [
+          -8,
+          9,
+          -6
+        ],
+        [
+          -6,
+          4,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0.000001-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0.000001",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0.000001-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0.000001",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0.000001-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0.000001",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          9,
+          -3,
+          5
+        ],
+        [
+          -8,
+          9,
+          -6
+        ],
+        [
+          -6,
+          4,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0.0001-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0.0001",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0.0001-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0.0001",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0.0001-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0.0001",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          9,
+          -3,
+          5
+        ],
+        [
+          -8,
+          9,
+          -6
+        ],
+        [
+          -6,
+          4,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0.01-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0.01",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0.01-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0.01",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r128-e0.01-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 128,
+      "delta": "0.01",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          9,
+          -3,
+          5
+        ],
+        [
+          -8,
+          9,
+          -6
+        ],
+        [
+          -6,
+          4,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          9,
+          2,
+          -5
+        ],
+        [
+          -5,
+          9,
+          -7
+        ],
+        [
+          4,
+          -2,
+          -3
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0.000001-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0.000001",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0.000001-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0.000001",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0.000001-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0.000001",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          9,
+          2,
+          -5
+        ],
+        [
+          -5,
+          9,
+          -7
+        ],
+        [
+          4,
+          -2,
+          -3
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0.0001-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0.0001",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0.0001-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0.0001",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0.0001-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0.0001",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          9,
+          2,
+          -5
+        ],
+        [
+          -5,
+          9,
+          -7
+        ],
+        [
+          4,
+          -2,
+          -3
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0.01-common_x",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0.01",
+      "profile": "common_x",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0.01-cyclic",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0.01",
+      "profile": "cyclic",
+      "error_axes": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary": false
+    },
+    {
+      "id": "symmetric-r256-e0.01-hashed",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "radius_denominator": 256,
+      "delta": "0.01",
+      "profile": "hashed",
+      "error_axes": [
+        [
+          9,
+          2,
+          -5
+        ],
+        [
+          -5,
+          9,
+          -7
+        ],
+        [
+          4,
+          -2,
+          -3
+        ]
+      ],
+      "primary": false
+    }
+  ],
+  "scope": "Separatelyregisteredpost-primary authored48case symmetric-seed numerical follow-up; originalprimaryunchanged."
+}

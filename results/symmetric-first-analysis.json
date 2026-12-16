@@ -1,0 +1,2081 @@
+{
+  "followup": {
+    "left": "paper_budget",
+    "right": "paper_fixed",
+    "metric": "observed_error",
+    "cases": 48,
+    "directions": {
+      "lower": 4,
+      "tie": 12,
+      "higher": 32
+    },
+    "median_left_error": 0.0001075261511967491,
+    "median_right_error": 1.3736197514219412e-07,
+    "mean_left_length": 203.5,
+    "mean_right_length": 766,
+    "records": [
+      {
+        "id": "symmetric-r32-e0-common_x",
+        "left_error": 3.5528772582725516e-15,
+        "right_error": 3.5528772582725516e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0-cyclic",
+        "left_error": 3.5528772582725516e-15,
+        "right_error": 3.5528772582725516e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0-hashed",
+        "left_error": 3.5528772582725516e-15,
+        "right_error": 3.5528772582725516e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.000001-common_x",
+        "left_error": 2.0001597212213054e-06,
+        "right_error": 1.9984232607823628e-14,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.000001-cyclic",
+        "left_error": 2.00034790305986e-06,
+        "right_error": 2.00000000000702e-06,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.000001-hashed",
+        "left_error": 1.7776748969548021e-06,
+        "right_error": 1.74574083621115e-06,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.0001-common_x",
+        "left_error": 0.001501953066406244,
+        "right_error": 2.942098641584833e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.0001-cyclic",
+        "left_error": 0.0015090340827014468,
+        "right_error": 0.00020000000400004507,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.0001-hashed",
+        "left_error": 0.0011349206825440204,
+        "right_error": 0.00017455146776186237,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.01-common_x",
+        "left_error": 0.03125381632801867,
+        "right_error": 7.549752963794529e-15,
+        "direction": "higher",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.01-cyclic",
+        "left_error": 0.03125381632801867,
+        "right_error": 0.02000400526060338,
+        "direction": "higher",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.01-hashed",
+        "left_error": 0.03125381632801867,
+        "right_error": 0.017241287904972296,
+        "direction": "higher",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0-common_x",
+        "left_error": 9.769965374709145e-15,
+        "right_error": 9.769965374709145e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0-cyclic",
+        "left_error": 9.769965374709145e-15,
+        "right_error": 9.769965374709145e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0-hashed",
+        "left_error": 9.769965374709145e-15,
+        "right_error": 9.769965374709145e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.000001-common_x",
+        "left_error": 2.0000012597297095e-06,
+        "right_error": 5.662262469522448e-15,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.000001-cyclic",
+        "left_error": 2.000024897966133e-06,
+        "right_error": 1.999999999989656e-06,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.000001-hashed",
+        "left_error": 1.0540876037536666e-06,
+        "right_error": 5.345206878705935e-07,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.0001-common_x",
+        "left_error": 0.0005254882666015619,
+        "right_error": 2.0317135168336455e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.0001-cyclic",
+        "left_error": 0.0005290626365220564,
+        "right_error": 0.00020000000400000536,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.0001-hashed",
+        "left_error": 0.00042955807599778236,
+        "right_error": 5.343428945755003e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.01-common_x",
+        "left_error": 0.015625476888097237,
+        "right_error": 1.3989003471212353e-14,
+        "direction": "higher",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.01-cyclic",
+        "left_error": 0.015625476888097237,
+        "right_error": 0.020004004417528688,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.01-hashed",
+        "left_error": 0.015625476888097237,
+        "right_error": 0.005166010786636405,
+        "direction": "higher",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0-common_x",
+        "left_error": 2.6645378090298736e-15,
+        "right_error": 2.6645378090298736e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0-cyclic",
+        "left_error": 2.6645378090298736e-15,
+        "right_error": 2.6645378090298736e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0-hashed",
+        "left_error": 2.6645378090298736e-15,
+        "right_error": 2.6645378090298736e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.000001-common_x",
+        "left_error": 2.000000010205778e-06,
+        "right_error": 2.8976821645138897e-14,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.000001-cyclic",
+        "left_error": 2.0000030198223296e-06,
+        "right_error": 2.0000000000154155e-06,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.000001-hashed",
+        "left_error": 1.6785131245421257e-06,
+        "right_error": 2.7472391153760357e-07,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.0001-common_x",
+        "left_error": 0.0002813720666503902,
+        "right_error": 3.8746784661018836e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.0001-cyclic",
+        "left_error": 0.0002831675503339381,
+        "right_error": 0.00020000000399998682,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.0001-hashed",
+        "left_error": 0.0002520969911066942,
+        "right_error": 2.749995139978948e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.01-common_x",
+        "left_error": 0.00781255960623645,
+        "right_error": 3.3133138947485665e-14,
+        "direction": "higher",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.01-cyclic",
+        "left_error": 0.00781255960623645,
+        "right_error": 0.020004004151903353,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.01-hashed",
+        "left_error": 0.00781255960623645,
+        "right_error": 0.0030281611388237374,
+        "direction": "higher",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0-common_x",
+        "left_error": 7.105428681102784e-15,
+        "right_error": 7.105428681102784e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0-cyclic",
+        "left_error": 7.105428681102784e-15,
+        "right_error": 7.105428681102784e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0-hashed",
+        "left_error": 7.105428681102784e-15,
+        "right_error": 7.105428681102784e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.000001-common_x",
+        "left_error": 2.0354073112453702e-05,
+        "right_error": 2.7866598815409826e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.000001-cyclic",
+        "left_error": 2.2354032395262213e-05,
+        "right_error": 2.0000000000041135e-06,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.000001-hashed",
+        "left_error": 1.92335537742907e-05,
+        "right_error": 1.1141739583909134e-06,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.0001-common_x",
+        "left_error": 0.0002203430166625977,
+        "right_error": 3.1752379839985256e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.0001-cyclic",
+        "left_error": 0.00022124281104097935,
+        "right_error": 0.00020000000400000176,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.0001-hashed",
+        "left_error": 0.000192698269998236,
+        "right_error": 0.0001114364980514103,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.01-common_x",
+        "left_error": 0.003906257450630336,
+        "right_error": 1.0483450908738681e-14,
+        "direction": "higher",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.01-cyclic",
+        "left_error": 0.003906257450630336,
+        "right_error": 0.02000400405785392,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.01-hashed",
+        "left_error": 0.003906257450630336,
+        "right_error": 0.011336591492017462,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      }
+    ]
+  },
+  "stronger_older_control": {
+    "left": "paper_budget",
+    "right": "older_budget",
+    "metric": "observed_error",
+    "cases": 48,
+    "directions": {
+      "lower": 14,
+      "tie": 25,
+      "higher": 9
+    },
+    "median_left_error": 0.0001075261511967491,
+    "median_right_error": 0.0001113339839438998,
+    "mean_left_length": 203.5,
+    "mean_right_length": 203.5,
+    "records": [
+      {
+        "id": "symmetric-r32-e0-common_x",
+        "left_error": 3.5528772582725516e-15,
+        "right_error": 3.552962227954111e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0-cyclic",
+        "left_error": 3.5528772582725516e-15,
+        "right_error": 3.552962227954111e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0-hashed",
+        "left_error": 3.5528772582725516e-15,
+        "right_error": 3.552962227954111e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.000001-common_x",
+        "left_error": 2.0001597212213054e-06,
+        "right_error": 1.9999983144954426e-06,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r32-e0.000001-cyclic",
+        "left_error": 2.00034790305986e-06,
+        "right_error": 3.463859784429398e-06,
+        "direction": "lower",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r32-e0.000001-hashed",
+        "left_error": 1.7776748969548021e-06,
+        "right_error": 2.643251121745909e-06,
+        "direction": "lower",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r32-e0.0001-common_x",
+        "left_error": 0.001501953066406244,
+        "right_error": 0.0013210975663571272,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r32-e0.0001-cyclic",
+        "left_error": 0.0015090340827014468,
+        "right_error": 0.0011437518651815654,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r32-e0.0001-hashed",
+        "left_error": 0.0011349206825440204,
+        "right_error": 0.0012421481368138432,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r32-e0.01-common_x",
+        "left_error": 0.03125381632801867,
+        "right_error": 0.03125381632801867,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r32-e0.01-cyclic",
+        "left_error": 0.03125381632801867,
+        "right_error": 0.03125381632801867,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r32-e0.01-hashed",
+        "left_error": 0.03125381632801867,
+        "right_error": 0.03125381632801867,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r64-e0-common_x",
+        "left_error": 9.769965374709145e-15,
+        "right_error": 9.769965374709145e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0-cyclic",
+        "left_error": 9.769965374709145e-15,
+        "right_error": 9.769965374709145e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0-hashed",
+        "left_error": 9.769965374709145e-15,
+        "right_error": 9.769965374709145e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.000001-common_x",
+        "left_error": 2.0000012597297095e-06,
+        "right_error": 1.999999894090813e-06,
+        "direction": "higher",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r64-e0.000001-cyclic",
+        "left_error": 2.000024897966133e-06,
+        "right_error": 3.4641650525766012e-06,
+        "direction": "lower",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r64-e0.000001-hashed",
+        "left_error": 1.0540876037536666e-06,
+        "right_error": 1.7528020094305932e-06,
+        "direction": "lower",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r64-e0.0001-common_x",
+        "left_error": 0.0005254882666015619,
+        "right_error": 0.0003836195011638761,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r64-e0.0001-cyclic",
+        "left_error": 0.0005290626365220564,
+        "right_error": 0.00030857598211087587,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r64-e0.0001-hashed",
+        "left_error": 0.00042955807599778236,
+        "right_error": 0.00047185452085636006,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r64-e0.01-common_x",
+        "left_error": 0.015625476888097237,
+        "right_error": 0.015625476888097237,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r64-e0.01-cyclic",
+        "left_error": 0.015625476888097237,
+        "right_error": 0.015625476888097237,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r64-e0.01-hashed",
+        "left_error": 0.015625476888097237,
+        "right_error": 0.015625476888097237,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r128-e0-common_x",
+        "left_error": 2.6645378090298736e-15,
+        "right_error": 1.7763851626658037e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0-cyclic",
+        "left_error": 2.6645378090298736e-15,
+        "right_error": 1.7763851626658037e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0-hashed",
+        "left_error": 2.6645378090298736e-15,
+        "right_error": 1.7763851626658037e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.000001-common_x",
+        "left_error": 2.000000010205778e-06,
+        "right_error": 1.9999999933808364e-06,
+        "direction": "tie",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r128-e0.000001-cyclic",
+        "left_error": 2.0000030198223296e-06,
+        "right_error": 3.4641277886700852e-06,
+        "direction": "lower",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r128-e0.000001-hashed",
+        "left_error": 1.6785131245421257e-06,
+        "right_error": 2.164135490245415e-06,
+        "direction": "lower",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r128-e0.0001-common_x",
+        "left_error": 0.0002813720666503902,
+        "right_error": 0.00021625425557459893,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r128-e0.0001-cyclic",
+        "left_error": 0.0002831675503339381,
+        "right_error": 0.0004011461953475753,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r128-e0.0001-hashed",
+        "left_error": 0.0002520969911066942,
+        "right_error": 0.00027727552890681353,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r128-e0.01-common_x",
+        "left_error": 0.00781255960623645,
+        "right_error": 0.00781255960623645,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r128-e0.01-cyclic",
+        "left_error": 0.00781255960623645,
+        "right_error": 0.00781255960623645,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r128-e0.01-hashed",
+        "left_error": 0.00781255960623645,
+        "right_error": 0.00781255960623645,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r256-e0-common_x",
+        "left_error": 7.105428681102784e-15,
+        "right_error": 8.67363392348051e-19,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0-cyclic",
+        "left_error": 7.105428681102784e-15,
+        "right_error": 8.67363392348051e-19,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0-hashed",
+        "left_error": 7.105428681102784e-15,
+        "right_error": 8.67363392348051e-19,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.000001-common_x",
+        "left_error": 2.0354073112453702e-05,
+        "right_error": 2.0447637496899256e-05,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.000001-cyclic",
+        "left_error": 2.2354032395262213e-05,
+        "right_error": 1.8569795717069002e-05,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.000001-hashed",
+        "left_error": 1.92335537742907e-05,
+        "right_error": 2.1590875079863547e-05,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.0001-common_x",
+        "left_error": 0.0002203430166625977,
+        "right_error": 0.00020107709280793606,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.0001-cyclic",
+        "left_error": 0.00022124281104097935,
+        "right_error": 0.0003340260041088769,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.0001-hashed",
+        "left_error": 0.000192698269998236,
+        "right_error": 0.0002609052107822618,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.01-common_x",
+        "left_error": 0.003906257450630336,
+        "right_error": 0.003906257450630336,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r256-e0.01-cyclic",
+        "left_error": 0.003906257450630336,
+        "right_error": 0.003906257450630336,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r256-e0.01-hashed",
+        "left_error": 0.003906257450630336,
+        "right_error": 0.003906257450630336,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      }
+    ]
+  },
+  "ordinary_control": {
+    "left": "paper_budget",
+    "right": "ordinary_budget",
+    "metric": "observed_error",
+    "cases": 48,
+    "directions": {
+      "lower": 0,
+      "tie": 48,
+      "higher": 0
+    },
+    "median_left_error": 0.0001075261511967491,
+    "median_right_error": 0.0001075261511967491,
+    "mean_left_length": 203.5,
+    "mean_right_length": 203.5,
+    "records": [
+      {
+        "id": "symmetric-r32-e0-common_x",
+        "left_error": 3.5528772582725516e-15,
+        "right_error": 3.5528772582725516e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0-cyclic",
+        "left_error": 3.5528772582725516e-15,
+        "right_error": 3.5528772582725516e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0-hashed",
+        "left_error": 3.5528772582725516e-15,
+        "right_error": 3.5528772582725516e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.000001-common_x",
+        "left_error": 2.0001597212213054e-06,
+        "right_error": 2.0001597212213054e-06,
+        "direction": "tie",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r32-e0.000001-cyclic",
+        "left_error": 2.00034790305986e-06,
+        "right_error": 2.00034790305986e-06,
+        "direction": "tie",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r32-e0.000001-hashed",
+        "left_error": 1.7776748969548021e-06,
+        "right_error": 1.7776748969548021e-06,
+        "direction": "tie",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r32-e0.0001-common_x",
+        "left_error": 0.001501953066406244,
+        "right_error": 0.001501953066406244,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r32-e0.0001-cyclic",
+        "left_error": 0.0015090340827014468,
+        "right_error": 0.0015090340827014468,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r32-e0.0001-hashed",
+        "left_error": 0.0011349206825440204,
+        "right_error": 0.0011349206825440204,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r32-e0.01-common_x",
+        "left_error": 0.03125381632801867,
+        "right_error": 0.03125381632801867,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r32-e0.01-cyclic",
+        "left_error": 0.03125381632801867,
+        "right_error": 0.03125381632801867,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r32-e0.01-hashed",
+        "left_error": 0.03125381632801867,
+        "right_error": 0.03125381632801867,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r64-e0-common_x",
+        "left_error": 9.769965374709145e-15,
+        "right_error": 9.769965374709145e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0-cyclic",
+        "left_error": 9.769965374709145e-15,
+        "right_error": 9.769965374709145e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0-hashed",
+        "left_error": 9.769965374709145e-15,
+        "right_error": 9.769965374709145e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.000001-common_x",
+        "left_error": 2.0000012597297095e-06,
+        "right_error": 2.0000012597297095e-06,
+        "direction": "tie",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r64-e0.000001-cyclic",
+        "left_error": 2.000024897966133e-06,
+        "right_error": 2.000024897966133e-06,
+        "direction": "tie",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r64-e0.000001-hashed",
+        "left_error": 1.0540876037536666e-06,
+        "right_error": 1.0540876037536666e-06,
+        "direction": "tie",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r64-e0.0001-common_x",
+        "left_error": 0.0005254882666015619,
+        "right_error": 0.0005254882666015619,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r64-e0.0001-cyclic",
+        "left_error": 0.0005290626365220564,
+        "right_error": 0.0005290626365220564,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r64-e0.0001-hashed",
+        "left_error": 0.00042955807599778236,
+        "right_error": 0.00042955807599778236,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r64-e0.01-common_x",
+        "left_error": 0.015625476888097237,
+        "right_error": 0.015625476888097237,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r64-e0.01-cyclic",
+        "left_error": 0.015625476888097237,
+        "right_error": 0.015625476888097237,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r64-e0.01-hashed",
+        "left_error": 0.015625476888097237,
+        "right_error": 0.015625476888097237,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r128-e0-common_x",
+        "left_error": 2.6645378090298736e-15,
+        "right_error": 2.6645378090298736e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0-cyclic",
+        "left_error": 2.6645378090298736e-15,
+        "right_error": 2.6645378090298736e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0-hashed",
+        "left_error": 2.6645378090298736e-15,
+        "right_error": 2.6645378090298736e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.000001-common_x",
+        "left_error": 2.000000010205778e-06,
+        "right_error": 2.000000010205778e-06,
+        "direction": "tie",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r128-e0.000001-cyclic",
+        "left_error": 2.0000030198223296e-06,
+        "right_error": 2.0000030198223296e-06,
+        "direction": "tie",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r128-e0.000001-hashed",
+        "left_error": 1.6785131245421257e-06,
+        "right_error": 1.6785131245421257e-06,
+        "direction": "tie",
+        "left_length": 46,
+        "right_length": 46
+      },
+      {
+        "id": "symmetric-r128-e0.0001-common_x",
+        "left_error": 0.0002813720666503902,
+        "right_error": 0.0002813720666503902,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r128-e0.0001-cyclic",
+        "left_error": 0.0002831675503339381,
+        "right_error": 0.0002831675503339381,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r128-e0.0001-hashed",
+        "left_error": 0.0002520969911066942,
+        "right_error": 0.0002520969911066942,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r128-e0.01-common_x",
+        "left_error": 0.00781255960623645,
+        "right_error": 0.00781255960623645,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r128-e0.01-cyclic",
+        "left_error": 0.00781255960623645,
+        "right_error": 0.00781255960623645,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r128-e0.01-hashed",
+        "left_error": 0.00781255960623645,
+        "right_error": 0.00781255960623645,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r256-e0-common_x",
+        "left_error": 7.105428681102784e-15,
+        "right_error": 7.105428681102784e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0-cyclic",
+        "left_error": 7.105428681102784e-15,
+        "right_error": 7.105428681102784e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0-hashed",
+        "left_error": 7.105428681102784e-15,
+        "right_error": 7.105428681102784e-15,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.000001-common_x",
+        "left_error": 2.0354073112453702e-05,
+        "right_error": 2.0354073112453702e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.000001-cyclic",
+        "left_error": 2.2354032395262213e-05,
+        "right_error": 2.2354032395262213e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.000001-hashed",
+        "left_error": 1.92335537742907e-05,
+        "right_error": 1.92335537742907e-05,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.0001-common_x",
+        "left_error": 0.0002203430166625977,
+        "right_error": 0.0002203430166625977,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.0001-cyclic",
+        "left_error": 0.00022124281104097935,
+        "right_error": 0.00022124281104097935,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.0001-hashed",
+        "left_error": 0.000192698269998236,
+        "right_error": 0.000192698269998236,
+        "direction": "tie",
+        "left_length": 10,
+        "right_length": 10
+      },
+      {
+        "id": "symmetric-r256-e0.01-common_x",
+        "left_error": 0.003906257450630336,
+        "right_error": 0.003906257450630336,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r256-e0.01-cyclic",
+        "left_error": 0.003906257450630336,
+        "right_error": 0.003906257450630336,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      },
+      {
+        "id": "symmetric-r256-e0.01-hashed",
+        "left_error": 0.003906257450630336,
+        "right_error": 0.003906257450630336,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 1
+      }
+    ]
+  },
+  "relative_policy_vs_fixed_distortion": {
+    "left": "paper_relative",
+    "right": "paper_fixed",
+    "metric": "observed_distortion",
+    "cases": 48,
+    "directions": {
+      "lower": 19,
+      "tie": 21,
+      "higher": 8
+    },
+    "median_left_error": 0.0,
+    "median_right_error": 1.3736197380818846e-07,
+    "mean_left_length": 193.9375,
+    "mean_right_length": 766,
+    "records": [
+      {
+        "id": "symmetric-r32-e0-common_x",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0-hashed",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.000001-common_x",
+        "left_error": 1.998698337805884e-06,
+        "right_error": 2.3536949648656455e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.000001-cyclic",
+        "left_error": 2.0695312306734025e-06,
+        "right_error": 1.999999999979268e-06,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.000001-hashed",
+        "left_error": 1.671840650063779e-06,
+        "right_error": 1.7457408361833979e-06,
+        "direction": "lower",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 3.2973698421562037e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0002000000040000177,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00017455146776183494,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.01-common_x",
+        "left_error": 0.0,
+        "right_error": 3.9972367400840705e-15,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.01-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.02000400526060339,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r32-e0.01-hashed",
+        "left_error": 0.0,
+        "right_error": 0.0172412879049723,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0-common_x",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0-hashed",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.000001-common_x",
+        "left_error": 3.608145515216447e-08,
+        "right_error": 1.5432132976968352e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.000001-cyclic",
+        "left_error": 2.0354289682046547e-06,
+        "right_error": 1.999999999982727e-06,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.000001-hashed",
+        "left_error": 1.274601673443934e-06,
+        "right_error": 5.345206878775351e-07,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 3.0087087581622755e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399999937,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 5.343428945755723e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.01-common_x",
+        "left_error": 0.0,
+        "right_error": 4.219480905662505e-15,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.01-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.02000400441752878,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r64-e0.01-hashed",
+        "left_error": 0.0,
+        "right_error": 0.005166010786636437,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0-common_x",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0-hashed",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.000001-common_x",
+        "left_error": 1.1508899329921742e-10,
+        "right_error": 2.6312287119256403e-14,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.000001-cyclic",
+        "left_error": 2.017878839073266e-06,
+        "right_error": 2.0000000000119363e-06,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.000001-hashed",
+        "left_error": 1.3445140289215473e-06,
+        "right_error": 2.7472391153412666e-07,
+        "direction": "higher",
+        "left_length": 10,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 3.608225028176904e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000399998308,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 2.749995139978597e-05,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.01-common_x",
+        "left_error": 0.0,
+        "right_error": 3.395877928556443e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.01-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.020004004151903326,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r128-e0.01-hashed",
+        "left_error": 0.0,
+        "right_error": 0.0030281611388237296,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0-common_x",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0-hashed",
+        "left_error": 0.0,
+        "right_error": 0.0,
+        "direction": "tie",
+        "left_length": 766,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.000001-common_x",
+        "left_error": 0.0,
+        "right_error": 2.0761173667074875e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.000001-cyclic",
+        "left_error": 0.0,
+        "right_error": 2.0000000000041195e-06,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.000001-hashed",
+        "left_error": 0.0,
+        "right_error": 1.1141739583908956e-06,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.0001-common_x",
+        "left_error": 0.0,
+        "right_error": 2.4646953478168897e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.0001-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.00020000000400000108,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.0001-hashed",
+        "left_error": 0.0,
+        "right_error": 0.00011143649805140992,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.01-common_x",
+        "left_error": 0.0,
+        "right_error": 1.1419842971804573e-14,
+        "direction": "tie",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.01-cyclic",
+        "left_error": 0.0,
+        "right_error": 0.02000400405785385,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      },
+      {
+        "id": "symmetric-r256-e0.01-hashed",
+        "left_error": 0.0,
+        "right_error": 0.011336591492017422,
+        "direction": "lower",
+        "left_length": 1,
+        "right_length": 766
+      }
+    ]
+  },
+  "by_noise": {
+    "0": {
+      "left": "paper_budget",
+      "right": "paper_fixed",
+      "metric": "observed_error",
+      "cases": 12,
+      "directions": {
+        "lower": 0,
+        "tie": 12,
+        "higher": 0
+      },
+      "median_left_error": 5.3291529696876676e-15,
+      "median_right_error": 5.3291529696876676e-15,
+      "mean_left_length": 766,
+      "mean_right_length": 766,
+      "records": [
+        {
+          "id": "symmetric-r32-e0-common_x",
+          "left_error": 3.5528772582725516e-15,
+          "right_error": 3.5528772582725516e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r32-e0-cyclic",
+          "left_error": 3.5528772582725516e-15,
+          "right_error": 3.5528772582725516e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r32-e0-hashed",
+          "left_error": 3.5528772582725516e-15,
+          "right_error": 3.5528772582725516e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0-common_x",
+          "left_error": 9.769965374709145e-15,
+          "right_error": 9.769965374709145e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0-cyclic",
+          "left_error": 9.769965374709145e-15,
+          "right_error": 9.769965374709145e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0-hashed",
+          "left_error": 9.769965374709145e-15,
+          "right_error": 9.769965374709145e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0-common_x",
+          "left_error": 2.6645378090298736e-15,
+          "right_error": 2.6645378090298736e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0-cyclic",
+          "left_error": 2.6645378090298736e-15,
+          "right_error": 2.6645378090298736e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0-hashed",
+          "left_error": 2.6645378090298736e-15,
+          "right_error": 2.6645378090298736e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0-common_x",
+          "left_error": 7.105428681102784e-15,
+          "right_error": 7.105428681102784e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0-cyclic",
+          "left_error": 7.105428681102784e-15,
+          "right_error": 7.105428681102784e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0-hashed",
+          "left_error": 7.105428681102784e-15,
+          "right_error": 7.105428681102784e-15,
+          "direction": "tie",
+          "left_length": 766,
+          "right_length": 766
+        }
+      ]
+    },
+    "0.000001": {
+      "left": "paper_budget",
+      "right": "paper_fixed",
+      "metric": "observed_error",
+      "cases": 12,
+      "directions": {
+        "lower": 0,
+        "tie": 0,
+        "higher": 12
+      },
+      "median_left_error": 2.0000139588942312e-06,
+      "median_right_error": 8.243473231307534e-07,
+      "mean_left_length": 37,
+      "mean_right_length": 766,
+      "records": [
+        {
+          "id": "symmetric-r32-e0.000001-common_x",
+          "left_error": 2.0001597212213054e-06,
+          "right_error": 1.9984232607823628e-14,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r32-e0.000001-cyclic",
+          "left_error": 2.00034790305986e-06,
+          "right_error": 2.00000000000702e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r32-e0.000001-hashed",
+          "left_error": 1.7776748969548021e-06,
+          "right_error": 1.74574083621115e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0.000001-common_x",
+          "left_error": 2.0000012597297095e-06,
+          "right_error": 5.662262469522448e-15,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0.000001-cyclic",
+          "left_error": 2.000024897966133e-06,
+          "right_error": 1.999999999989656e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0.000001-hashed",
+          "left_error": 1.0540876037536666e-06,
+          "right_error": 5.345206878705935e-07,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0.000001-common_x",
+          "left_error": 2.000000010205778e-06,
+          "right_error": 2.8976821645138897e-14,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0.000001-cyclic",
+          "left_error": 2.0000030198223296e-06,
+          "right_error": 2.0000000000154155e-06,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0.000001-hashed",
+          "left_error": 1.6785131245421257e-06,
+          "right_error": 2.7472391153760357e-07,
+          "direction": "higher",
+          "left_length": 46,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0.000001-common_x",
+          "left_error": 2.0354073112453702e-05,
+          "right_error": 2.7866598815409826e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0.000001-cyclic",
+          "left_error": 2.2354032395262213e-05,
+          "right_error": 2.0000000000041135e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0.000001-hashed",
+          "left_error": 1.92335537742907e-05,
+          "right_error": 1.1141739583909134e-06,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        }
+      ]
+    },
+    "0.0001": {
+      "left": "paper_budget",
+      "right": "paper_fixed",
+      "metric": "observed_error",
+      "cases": 12,
+      "directions": {
+        "lower": 0,
+        "tie": 0,
+        "higher": 12
+      },
+      "median_left_error": 0.0003563628131658602,
+      "median_right_error": 8.243539375448017e-05,
+      "mean_left_length": 10,
+      "mean_right_length": 766,
+      "records": [
+        {
+          "id": "symmetric-r32-e0.0001-common_x",
+          "left_error": 0.001501953066406244,
+          "right_error": 2.942098641584833e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r32-e0.0001-cyclic",
+          "left_error": 0.0015090340827014468,
+          "right_error": 0.00020000000400004507,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r32-e0.0001-hashed",
+          "left_error": 0.0011349206825440204,
+          "right_error": 0.00017455146776186237,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0.0001-common_x",
+          "left_error": 0.0005254882666015619,
+          "right_error": 2.0317135168336455e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0.0001-cyclic",
+          "left_error": 0.0005290626365220564,
+          "right_error": 0.00020000000400000536,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0.0001-hashed",
+          "left_error": 0.00042955807599778236,
+          "right_error": 5.343428945755003e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0.0001-common_x",
+          "left_error": 0.0002813720666503902,
+          "right_error": 3.8746784661018836e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0.0001-cyclic",
+          "left_error": 0.0002831675503339381,
+          "right_error": 0.00020000000399998682,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0.0001-hashed",
+          "left_error": 0.0002520969911066942,
+          "right_error": 2.749995139978948e-05,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0.0001-common_x",
+          "left_error": 0.0002203430166625977,
+          "right_error": 3.1752379839985256e-14,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0.0001-cyclic",
+          "left_error": 0.00022124281104097935,
+          "right_error": 0.00020000000400000176,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0.0001-hashed",
+          "left_error": 0.000192698269998236,
+          "right_error": 0.0001114364980514103,
+          "direction": "higher",
+          "left_length": 10,
+          "right_length": 766
+        }
+      ]
+    },
+    "0.01": {
+      "left": "paper_budget",
+      "right": "paper_fixed",
+      "metric": "observed_error",
+      "cases": 12,
+      "directions": {
+        "lower": 4,
+        "tie": 0,
+        "higher": 8
+      },
+      "median_left_error": 0.011719018247166844,
+      "median_right_error": 0.008251301139326933,
+      "mean_left_length": 1,
+      "mean_right_length": 766,
+      "records": [
+        {
+          "id": "symmetric-r32-e0.01-common_x",
+          "left_error": 0.03125381632801867,
+          "right_error": 7.549752963794529e-15,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r32-e0.01-cyclic",
+          "left_error": 0.03125381632801867,
+          "right_error": 0.02000400526060338,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r32-e0.01-hashed",
+          "left_error": 0.03125381632801867,
+          "right_error": 0.017241287904972296,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0.01-common_x",
+          "left_error": 0.015625476888097237,
+          "right_error": 1.3989003471212353e-14,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0.01-cyclic",
+          "left_error": 0.015625476888097237,
+          "right_error": 0.020004004417528688,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r64-e0.01-hashed",
+          "left_error": 0.015625476888097237,
+          "right_error": 0.005166010786636405,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0.01-common_x",
+          "left_error": 0.00781255960623645,
+          "right_error": 3.3133138947485665e-14,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0.01-cyclic",
+          "left_error": 0.00781255960623645,
+          "right_error": 0.020004004151903353,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r128-e0.01-hashed",
+          "left_error": 0.00781255960623645,
+          "right_error": 0.0030281611388237374,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0.01-common_x",
+          "left_error": 0.003906257450630336,
+          "right_error": 1.0483450908738681e-14,
+          "direction": "higher",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0.01-cyclic",
+          "left_error": 0.003906257450630336,
+          "right_error": 0.02000400405785392,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        },
+        {
+          "id": "symmetric-r256-e0.01-hashed",
+          "left_error": 0.003906257450630336,
+          "right_error": 0.011336591492017462,
+          "direction": "lower",
+          "left_length": 1,
+          "right_length": 766
+        }
+      ]
+    }
+  },
+  "relative_policy_choices": {
+    "0": {
+      "paper-n9-Y": 6,
+      "paper-n9-Z": 6
+    },
+    "0.000001": {
+      "paper-n3-X": 3,
+      "paper-n3-Z": 3,
+      "paper-n3-Y": 3,
+      "paper-n1-X": 3
+    },
+    "0.0001": {
+      "paper-n1-X": 12
+    },
+    "0.01": {
+      "paper-n1-X": 12
+    }
+  },
+  "empty_control": "All empty words have zero length and zero identity residual. This audit is not an identity compiler comparison or full synthesis result.",
+  "scope": "Separately registered post-primary symmetric-seed follow-up; no population inference, hardware trial or full compilation/asymptotic result.",
+  "ordinary_control_exact_choice_tie": true
+}

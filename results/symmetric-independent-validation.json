@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "cases": 48,
+  "candidate_products": 2208,
+  "high_precision_ideal_residuals": 184,
+  "independent_precision": 500,
+  "ideal_reference_tolerance": "1e-450",
+  "scope": "Independently rebuilt literal words, NumPy products/norms and choices; 500dps direct ideal products vs intervals. Conditional mathematical bounds, not a hardware or fullcompiler proof."
+}
