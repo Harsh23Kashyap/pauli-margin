@@ -2,19 +2,19 @@
 
 A finite gate-word review desk related to Bouland, Shyaka and Zhang’s [inverse-free Solovay–Kitaev work](https://arxiv.org/abs/2610.03655v1).
 
-The original primary study has 72 authored coherent-error scenarios. A conservative bound minimizer chooses 10 gates instead of the fixed 766: **27 simulated residuals are lower, 45 higher**. The ordinary telescoping control makes exactly the same choices. This is a tradeoff diagnostic, not a uniformly better compiler.
+The primary study covers 72 authored coherent-error scenarios. The bound-minimizing word uses 10 gates, compared with 766 for the fixed word. Its simulated residual is lower in **27 cases** and higher in **45**. The ordinary telescoping control makes the same choices and ties exactly. This study measures that tradeoff, without establishing a general compiler advantage.
 
 [Open the interactive review desk](https://harsh23kashyap.github.io/pauli-margin/)
 
 ## What is implemented
 
-Own finite matrix implementations of Equation 2 / Fact 3.6, older f-word controls, a conditional relative-distortion check and the empty-identity control. The original 288 scenarios and a separately registered 48-scenario symmetric follow-up are saved. The follow-up does not replace the original result: at the matching primary noise parameter, all 12 follow-up cases have higher error under the shorter rule.
+The review desk includes finite-matrix implementations of Equation 2 and Fact 3.6, older f-word controls, a conditional relative-distortion check and the empty-identity control. It contains 288 original scenarios and a separately registered 48-scenario symmetric follow-up. At the matching primary noise parameter, the shorter rule has a higher residual in all 12 follow-up cases.
 
-The app lets you inspect literal words, saved depth curves, conditional bounds, numerical floors and source-bound case records. Notes remain local; text, JSON and escaped HTML reviews can be exported.
+The app lets you inspect literal words, saved depth curves, conditional bounds, numerical floors and source-bound case records. Text-size and theme controls are available in the header. Notes stay in this browser, and reviews can be exported as text, JSON or HTML.
 
 ## Scope
 
-These are authored dependent simulations, not hardware trials or independent population samples. Full Algorithms 1–4, constant nets, bisection, aiming and the paper’s asymptotic exponents are not reproduced. Bounds assume exact U, unitary gates and known Pauli error limits. The 25% check does not establish the paper’s full aiming accuracy. Empty identity is a trivial zero-residual control, not a nontrivial compiler.
+The results come from authored, dependent simulations. No device measurements or independent population sample are included. The full compiler, constant nets, bisection, aiming routines and asymptotic exponents are outside this study. Bounds assume exact U, unitary gates and known Pauli error limits. Passing the 25% check does not establish the paper’s full aiming accuracy. Empty identity reports zero residual and zero gates, so it serves as a trivial control.
 
 ## Verify and run
 
